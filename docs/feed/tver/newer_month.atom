@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-11-29T02:05:49+09:00</updated>
+  <updated>2026-11-29T10:05:47+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>＆Hulu_[大ブームを巻き起こした韓国ドラマ「トッケビ ～君がくれた愛しい日々～」第1話後編をご紹介。“不滅の命”を生きる“トッケビ”がヒロインと運命の出会いを果たす…]</title>
+    <id>https://tver.jp/episodes/ept4fhayt0</id>
+    <updated>2026-11-29T02:59:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ept4fhayt0" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sra0rjkmpz.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ ＆Hulu
+                        &lt;a href="https://tver.jp/series/sra0rjkmpz" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        Huluの魅力を幅広く配信タイミングに合わせてご紹介する日本テレビの番組「＆Hulu」！なかでも、「傑作シアター&amp;Hulu」コーナーでは、Huluで見ることのできる最新の国内外のドラマ、映画、バラエティー、そして“Huluだけで見ることができる”オリジナルコンテンツなどを、多岐にわたってご紹介します！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年11月29日(日)02時59分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月12日(土)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 11月28日(土)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : 日テレ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ept4fhayt0.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                大ブームを巻き起こした韓国ドラマ「トッケビ ～君がくれた愛しい日々～」第1話後編を紹介▼900年もの間、“トッケビの花嫁”を探し続けてきた不滅の命を持つトッケビ、キム・シン。そんな彼の前に現れた女子高生ウンタクは、自分こそがトッケビの花嫁だと主張する。半信半疑のシンだったが、ウンタクとの出会いによって、止まっていた運命が少しずつ動き始める。果たしてウンタクは本当に花嫁なのか？&lt;br&gt;(C) STUDIO DRAGON CORPORATION
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>ただ愛する仲_[第20話]</title>
     <id>https://tver.jp/episodes/ep229bise3</id>

@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/original</title>
   <id>https://tver.jp/</id>
-  <updated>2026-11-29T02:05:49+09:00</updated>
+  <updated>2026-11-29T10:05:47+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_original.atom" />
+  <entry>
+    <title>週刊連載Fの大罪_[主演・山中柔太朗 情報解禁SPインタビュー]</title>
+    <id>https://tver.jp/episodes/epsgv2894m</id>
+    <updated>2026-11-29T05:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epsgv2894m" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sroe8dili0.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 週刊連載Fの大罪
+                        &lt;a href="https://tver.jp/series/sroe8dili0" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        M!LK 山中柔太朗　初単独主演！&lt;br&gt;ウソと罪を塗り重ねる、漫画編集者役に挑戦&lt;br&gt;&lt;br&gt;国民的漫画家の死を目の当たりにした編集者が、&lt;br&gt;死を隠ぺいし、自らの手で漫画を描き続ける！&lt;br&gt;“バレたら、すべてが終わる”…&lt;br&gt;ウソと罪が連鎖する、スパイラル・クライムサスペンス開幕！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年11月29日(日)05時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年04月07日(水)23時00分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : &lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : カンテレ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epsgv2894m.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                27年1月放送スタートの、水ドラ★イレブン「週刊連載Fの大罪」。情報解禁に合わせて、今作が初の単独主演となる山中柔太朗が、胸の内を明かすSPインタビュー。「出演が決まった時に感じたこと」「撮影への意気込み」など…本作への熱い想いとは？&lt;br&gt;&lt;br&gt;&lt;br&gt;★事前にTVer"お気に入り登録"で1話配信開始をお知らせ！ ※スマートフォンアプリのみ
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>僕と彼女の49日_[豪華共演者解禁 ！『僕と彼女の49日』1月土曜23時スタート ！]</title>
     <id>https://tver.jp/episodes/epk89ey6rp</id>
