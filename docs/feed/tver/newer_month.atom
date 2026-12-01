@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-01T14:06:03+09:00</updated>
+  <updated>2026-12-01T16:06:12+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>イ・サン_[第42話「衝撃の処分」]</title>
+    <id>https://tver.jp/episodes/ep4d7i7yuo</id>
+    <updated>2026-12-01T15:56:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep4d7i7yuo" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srtarneq9c.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ イ・サン
+                        &lt;a href="https://tver.jp/series/srtarneq9c" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        サンが11歳のとき、王位継承者であった父は、何者かの陰謀により謀反の濡れ衣を着せられ、&lt;br&gt;サンの祖父である第21代王・英祖（ヨンジョ）によって死に至らしめられる。&lt;br&gt;父を救えなかった無念、また最後に父が残した「聖君になれ」という言葉を胸に抱き、王位継承者となったサンは、民を大切にする賢君である祖父・英祖から、王としての哲学や手腕を学ぶ。一方で、サンの父を陥れた黒幕とその一派は朝廷内にはびこり、今度はサンの廃位や暗殺を企むのだった。しかし、陰謀や策略が渦巻く中にあっても、幼い頃に友情で結ばれたソンヨンとテス、頭脳明晰な側近ホン・グギョンなど周囲の人びとに支えられ、幾多の困難を乗り越えていく。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月01日(火)15時56分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月08日(火)15時56分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月1日(火)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : BS朝日&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep4d7i7yuo.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                サンを捕らえる為、老論派の重臣たちと兵を引き連れ宮殿に攻め込んだ貞純（チョンスン）王妃。だが、そこへ突然、サンと共に王、英祖（ヨンジョ）が現れる。二度と意識が戻らぬと思っていた英祖の姿に、愕然とする王妃たち。サンに反旗を翻した王妃や重臣たちを見て激怒した王は、すぐに重臣たちを投獄し、王妃とファワンは居所に軟禁するよう命ずる。&lt;br&gt;今回の件の一部始終を聞き怒った英祖は、関わった者すべてに死をもって償わせるとサンに告げる。だが意識を取り戻したとはいえ依然英祖の容態が深刻なことを聞いたサンは、彼の体を気遣い、今回の処分をすべて自分に任せてくれるよう願い出る。&lt;br&gt;一方、投獄されたチョン・フギョムは獄中からひそかにチェ・ソクチュに救いを求める書状を送る…。&lt;br&gt;&lt;br&gt;【月曜～金曜ごご2時54分 BS朝日で放送】
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>VIVANT_[第二十二話 奇跡の正体、復活]</title>
     <id>https://tver.jp/episodes/epsig3fo3b</id>
