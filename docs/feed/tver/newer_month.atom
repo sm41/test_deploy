@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-04T20:05:50+09:00</updated>
+  <updated>2026-12-04T22:06:08+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>松本清張シリーズ_[影の地帯]</title>
+    <id>https://tver.jp/episodes/epy11235si</id>
+    <updated>2026-12-04T20:58:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epy11235si" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr6ofe57e5.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 松本清張シリーズ
+                        &lt;a href="https://tver.jp/series/sr6ofe57e5" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        人間の深奥を見据え、社会の闇に挑んだ日本文学界の頂点、小説家・松本清張 原作のサスペンスを厳選して放送。&lt;br&gt;ミステリーの枠を越えた重厚な人間ドラマをお楽しみください。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月04日(金)20時58分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月11日(金)20時57分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月4日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : BS11&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epy11235si.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                写真家・田代（古谷）は友人・久野（矢崎）と飲んだクラブで、別れた妻・礼子（増田）を見かける。ママの英子（川島美津子）をまじえ、開発会社の男と話していた。&lt;br&gt; 撮影で出かけた湖畔の夜、田代は湖に木箱を落としている男たちを目撃してシャッターを切る。箱のシミをふいた新聞紙を拾う。自主党前総裁が失踪して公開捜査という記事が載っていた。&lt;br&gt; 翌朝、土産物屋の陰から礼子が現れ、「危ないから、すぐ東京へ帰ってくれ」といい、自転車で去った。田代は、礼子が住む「川井」という家を訪ねるが、いないといわれる。青梅の雑木林で英子が殺されていた。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>恋の花が咲きました～2人はパトロール中～（放送版）_[第3話]</title>
     <id>https://tver.jp/episodes/ep2752ywnq</id>
