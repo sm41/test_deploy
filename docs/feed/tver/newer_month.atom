@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-05T14:06:02+09:00</updated>
+  <updated>2026-12-05T16:06:03+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>花ざかりの君たちへ_[#1 女子が男子校に秘密の転入!?【憧れの桜咲学園へ】]</title>
+    <id>https://tver.jp/episodes/epzhjemnzj</id>
+    <updated>2026-12-05T15:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epzhjemnzj" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srxb84ehx2.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 花ざかりの君たちへ
+                        &lt;a href="https://tver.jp/series/srxb84ehx2" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        世代を超えて愛され続けてきた、シリーズ累計1,700万部を突破の大ヒット漫画『花ざかりの君たちへ』。連載開始30周年を記念して新たにドラマ化！憧れの人に会うため、男のふりをして全寮制の男子校・桜咲学園へ転入した芦屋瑞稀(河村花)を待っていたのは、個性豊かな仲間たち！秘密の男子校生活は、恋に、友情に、毎日が大騒ぎ！今、一度きりの青春が走り出す――！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月05日(土)15時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年04月01日(木)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月5日(土)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : 日テレ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epzhjemnzj.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                憧れのハイジャン選手・佐野泉(長谷川慎)に会いたい一心で、アメリカから一人で帰国した芦屋瑞稀(河村花)。&lt;br&gt;女の子であることを隠し、全寮制の男子校・桜咲学園に転入するが、憧れの佐野はすでにハイジャンを辞めていた。&lt;br&gt;サッカー部・中津秀一(藤原樹)をはじめとする個性豊かな仲間たちとの青春、そして絶対に知られてはいけない秘密……。&lt;br&gt;波乱だらけの男子校生活が幕を開ける!果たして、瑞稀の想いは佐野に届くのか?
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>ヴェラ～信念の女警部～ シーズン13_[第2話「抱えた重荷（後編）」]</title>
     <id>https://tver.jp/episodes/epwg0jbbwu</id>
