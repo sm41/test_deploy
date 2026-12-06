@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-06T20:06:03+09:00</updated>
+  <updated>2026-12-06T22:05:53+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>泣いてたまるか_[さよなら敬礼！]</title>
+    <id>https://tver.jp/episodes/ep0mruynu3</id>
+    <updated>2026-12-06T20:50:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep0mruynu3" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srv8a45d2k.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 泣いてたまるか
+                        &lt;a href="https://tver.jp/series/srv8a45d2k" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        どんな逆境にも負けず、どんなことが起きようとも歯を食いしばってそれに耐え｢泣いてたまるか！｣と立ち上がっていく男の“根性喜劇”。&lt;br&gt;大人も子供も揃って楽しめる単純明快なストーリー展開。その中に心温まるヒューマニズムと善意、こころよい笑いとほのぼのとした温かさを盛り込んだ１話完結のドラマ。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月06日(日)20時50分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月04日(月)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月6日(日)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : tvk&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep0mruynu3.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                上野駅前の派出所に勤務する渡辺順三は、ある日、パトロール中に赤ん坊を抱いた若い女の人と出会う。&lt;br&gt;その人は、いなくなった赤ん坊の父親を待っているようだが・・・。&lt;br&gt;&lt;br&gt;作品のオリジナリティを尊重し、放送当時のまま配信いたします。&lt;br&gt;一部表現を無音処理している場合がございます。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>スケバン刑事Ⅱ少女鉄仮面伝説_[第28話「打倒サキ！女子中学生ツッパリ組」]</title>
     <id>https://tver.jp/episodes/epndq536em</id>
