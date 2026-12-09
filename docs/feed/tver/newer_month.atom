@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-09T18:05:52+09:00</updated>
+  <updated>2026-12-09T20:05:58+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>孤独のグルメ Season6_[第3話 東京都目黒区三田のチキンと野菜の薬膳スープカレー]</title>
+    <id>https://tver.jp/episodes/ephf8n47s5</id>
+    <updated>2026-12-09T18:25:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ephf8n47s5" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr1tn9u6sx.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 孤独のグルメ Season6
+                        &lt;a href="https://tver.jp/series/sr1tn9u6sx" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        主人公・井之頭五郎を演じるのは、個性的かつ実力派俳優、松重豊。SPA(スパ)!で人気沸騰中のマンガ「孤独のグルメ」がテレビ東京の水曜深夜に異色の連続グルメドラマとして誕生！&lt;br&gt;個人で輸入雑貨商を営む男・”井之頭　五郎（いのがしら　ごろう）”は、商用で日々いろいろな街を訪れる。そして一人、ふと立ち寄った店で食事をする。そこで、まさに言葉に表現できないようなグルメたちに出会うのであった…。ただ料理のうんちくを述べるのではなく、ひたすらに主人公の食事シーンと心理描写をつづり、ドキュメンタリーのように淡々とストーリーが流れていく原作人気マンガ、「孤独のグルメ」を実写化。&lt;br&gt;【キャスト】&lt;br&gt;井之頭　五郎…松重 豊 ほか&lt;br&gt;【コーナー出演】&lt;br&gt;久住昌之&lt;br&gt;【スタッフ】&lt;br&gt;原作： 『孤独のグルメ』作／久住昌之・画／谷口ジロー（扶桑社刊）&lt;br&gt;脚本： 田口佳宏　板坂 尚　&lt;br&gt;監督： 溝口憲司　宝来忠昭&lt;br&gt;音楽： 久住昌之&lt;br&gt;&lt;br&gt;©2012　久住昌之・谷口ジロー・扶桑社/テレビ東京
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月09日(水)18時25分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月23日(水)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月9日(水)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレ東&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ephf8n47s5.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                井之頭五郎（松重豊）は、緊張の面持ちで目黒駅へ降り立った。ホテルの客室リニューアルに向けたプレゼンのためだ。担当者の工藤（山崎樹範）に自信満々にプランを提案した五郎だったが、工藤は怪訝な表情に……。芳しくないプレゼン結果に、トボトボと歩くうちに知らない住宅街へ迷い込んだ五郎。自分が空腹だということに気づく。住宅街で店を探し始めた五郎だが、全く見つからない。焦った五郎の目の前に、ある店の看板が――。　［期間限定無料配信］　テレビ東京にて毎週月曜～木曜夕方5時45分より放送中！／ＢＳテレ東にて毎週日曜夕方6時15分より放送中！※放送時刻は予告なく変更する場合がございます。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>恋の花が咲きました～2人はパトロール中～（放送版）_[第6話]</title>
     <id>https://tver.jp/episodes/eppj6j52c7</id>
@@ -510,90 +552,6 @@
             &lt;hr&gt;
             &lt;p&gt;
                 【12月15日いよいよ最終回】お気に入り登録で見逃さない！&lt;br&gt;いろは（上白石萌音）が実はもうこの世の人ではないということを凜花（剛力彩芽）から告げられた生琉（向井康二）は、彩葉（上白石萌音・2役）のアパートへ向かう。そこでふたりはお互いの想いを伝えて…。&lt;br&gt;そんな中、彩葉と生琉が抱き合っている写真が保護者の間で拡散され、学校は対応に追われていた。盗撮をした中村涼子（イモトアヤコ）が保護者集会での説明を求め、大騒ぎに。塚本（YOU）に事情を聞かれた生琉は、写真を撮られたときの状況を説明するが…。&lt;br&gt;そして迎えた保護者集会当日。そこには学校を休んでいる羽津希（越野ラナン）の母・志音（鈴木亜美）の姿もあった。塚本が事情を説明するも、彩葉を辞めさせたい涼子の怒りは収まらず、さらに抗議の声を上げる。何とか収まり始めて、生琉の謝罪で保護者会が終わろうとしたそのとき、まさかの人物が口を開き…！！
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>加登presents はかねこ日記～あの日の続き～_[静かなお父さん]</title>
-    <id>https://tver.jp/episodes/epafvjkd1b</id>
-    <updated>2026-12-08T22:00:00+09:00</updated>
-    <link href="https://tver.jp/episodes/epafvjkd1b" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sredw0ku0u.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ 加登presents はかねこ日記～あの日の続き～
-                        &lt;a href="https://tver.jp/series/sredw0ku0u" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        「ここは会いたい人にいつでも会える場所…」をテーマに&lt;br&gt;お墓に住み着いている猫の視点から、お墓参りに来る人々とそこに眠る人の&lt;br&gt;心温まる話を紹介する短編ドラマ。
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月08日(火)22時00分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2027年01月05日(火)21時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月8日(火)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : テレビ大阪&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epafvjkd1b.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                父のお墓参りに訪れた母と娘。お墓へ到着しても口げんかは絶えず… 思わず二人が仲裁を求めたのは、お墓に眠る父でした。
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>kiDnap GAME_[第10話 ＜地上波版（日本語吹替）＞ついに2人が直接対決！]</title>
-    <id>https://tver.jp/episodes/eprayb0162</id>
-    <updated>2026-12-08T21:54:00+09:00</updated>
-    <link href="https://tver.jp/episodes/eprayb0162" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr3wsgs48k.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ kiDnap GAME
-                        &lt;a href="https://tver.jp/series/sr3wsgs48k" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        アジア7都市で同時に誘拐事件が発生するところから物語が始まる。東京、ソウル、台北、シンガポール、バンコク、マニラ、そして那覇。世界中でセンセーショナルに報道される中、被害者の家族のもとに一通のメールが届く「kiDnap GAMEに招待されました。愛する人を救うために、どこまでできますか？」。ゲームの出場者にはそれぞれ異なる指令が出され、大切な人を救うためには、他の出場者より先にミッションをクリアしなければならない。タイムリミットは10日間。国籍も、経歴も、宗教も異なる7人は何故ゲームの出場者になってしまったのか？このサバイバルゲームを主催しているのは一体誰なのか？そしてその目的は一体何なのか？妻を誘拐された東京の刑事、新出敏郎はソウルの医師、ハン・キジュと共に、人質全員の救出と犯人確保のために立ち上がる。新出は10日間で事件を解決できるのか？それとも、誰かがミッションを達成してしまうのか？極限状態で繰り広げられる究極のサバイバルゲームが、今開幕する！
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月08日(火)21時54分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2026年12月15日(火)21時00分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月8日(火)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : フジテレビ&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/eprayb0162.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                ジャニスはキジュに睡眠薬入りのコーヒーを飲ませ、その間に最終問題を一人でクリアしようとしていた。キジュを眠らせたにも関わらず自分も転寝をしていると、携帯の着信で起こされた。「アンディ脱落」。うかつなタイムロスに焦るジャニスは、キジュを置いて最終ポイントに向かう。最終ポイントはわかっている。マーライオンに違いない。自身満々で写真を送るも不正解。別のマーライオンなのか？目を覚ましたキジュも急ぎマーライオンへ向かい、ジャニスを見つける。そこで、2人は日本人観光客の会話を耳にする。「日本にもマーライオンがあるんだ・・・」。正解は函館のマーライオンだった。ジャニスは5年前函館に勤務していた。その時に恋人・トニーと出会ったのである。これから函館に向かってもタイムリミットには間に合わない。転寝のタイムロスが命取りになった。泣き崩れるジャニスはキジュに言う「私を殺して娘を助けなさい」。新出は今頃、沙織を助けるために犯人を追いかけているに違いないと。キジュの中に疑心暗鬼が増幅していく。なぜなら、参加者は新出とキジュの二人になったのだ。沙織が助かるか、リアンが助かるのか。新出はアンディの情報から犯人が東京にいることを突き止める。キジュは新出に、君が犯人を捕まえたら君の勝ちだ。君が裏切ったら殺す！と悲壮な決意を告げる。その時、監禁されている沙織の前に犯人が現れた。その犯人とは・・・。
             &lt;/p&gt;
         &lt;/body&gt;    </content>
   </entry>
