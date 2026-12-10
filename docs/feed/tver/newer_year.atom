@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/year</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-10T20:06:20+09:00</updated>
+  <updated>2026-12-10T22:05:51+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_year.atom" />
+  <entry>
+    <title>シュガードッグライフ_[＃１　君のために作るごはん]</title>
+    <id>https://tver.jp/episodes/ep0u9i9ete</id>
+    <updated>2026-12-10T20:30:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep0u9i9ete" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srzpgnldmq.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ シュガードッグライフ
+                        &lt;a href="https://tver.jp/series/srzpgnldmq" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        天然たらしなおまわりさん×料理上手な大学生&lt;br&gt;おうちごはんから始まるじわキュンラブ
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月10日(木)20時30分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月10日(日)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 2024年放送&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : ABCテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep0u9i9ete.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                童顔＆低身長がコンプレックスな大学生の唯純(田中洸希)は、警察官の天沢(多和田任益)に夜道で未成年と間違えられ誤補導されかける。学生証を見せて二十歳だと証明すると、驚く天沢。&lt;br&gt;後日、唯純のバイト先のコンビニに天沢がやってくる。以降、毎日来店してはおすすめ弁当を聞いてくる天沢に「うぜぇ野郎だ…」と思いつつも、「飯、作りに行ってやろうか？」と口走ってしまう唯純。天沢は「楽しみだなー。桜庭君のごはん」と満面の笑みを浮かべる。唯純は手料理を振る舞うために天沢の家へと行くことになり…&lt;br&gt;&lt;br&gt;＝＝＝＝＝配信スケジュール＝＝＝＝＝&lt;br&gt;12月10日(木)夜8時30分～　#1&lt;br&gt;12月11日(金)夜8時30分～　#2&lt;br&gt;12月12日(土)夜8時30分～　#3&lt;br&gt;12月13日(日)夜8時30分～　#4&lt;br&gt;12月14日(月)夜8時30分～　#5&lt;br&gt;12月15日(火)夜8時30分～　#6&lt;br&gt;12月16日(水)夜8時30分～　#7&lt;br&gt;12月17日(木)夜8時30分～　#8&lt;br&gt;12月18日(金)夜8時30分～　#9（最終話）
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>こんばんは、朝山家です。_[第2話 うまくいかないことばかり]</title>
     <id>https://tver.jp/episodes/epdl3irnu5</id>
