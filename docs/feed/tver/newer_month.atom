@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-11T00:06:03+09:00</updated>
+  <updated>2026-12-11T10:05:55+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
@@ -10,21 +10,21 @@
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
   <entry>
-    <title>波うららかに、めおと日和_[第9話 初めて語られる過去。胸に刻む今]</title>
-    <id>https://tver.jp/episodes/ep7d50fsqe</id>
-    <updated>2026-12-10T22:54:00+09:00</updated>
-    <link href="https://tver.jp/episodes/ep7d50fsqe" />
+    <title>時代劇シリーズ　必殺仕事人Ⅴ_[第１８話　花屋の政、ワル仕事人と闘う]</title>
+    <id>https://tver.jp/episodes/epy8ww236r</id>
+    <updated>2026-12-11T09:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epy8ww236r" />
     <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr5zjd5b8b.jpg"&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srkloc6sh2.jpg"&gt;
             &lt;hr&gt;
             &lt;div&gt;
                 &lt;details&gt;
                     &lt;summary&gt;
-                        🎞️ 波うららかに、めおと日和
-                        &lt;a href="https://tver.jp/series/sr5zjd5b8b" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                        🎞️ 時代劇シリーズ　必殺仕事人Ⅴ
+                        &lt;a href="https://tver.jp/series/srkloc6sh2" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
                     &lt;/summary&gt;
                     &lt;p&gt;
-                        昭和十二年を舞台に主人公・江端なつ美（芳根京子）と、帝国海軍に勤める夫・瀧昌（本田響矢）ら“初心な夫婦”の日常を描いた“恋”物語。 昨年2025年4月期にて放送し、日本中に温かな感動とトキメキをお届けした『波うららかに、めおと日和』の続編が、「木曜劇場」にてカムバック！&lt;br&gt;前作の爽やかな春の風から一転、今作で描かれるのは、黄金色に色づく景色のように、より深みを増していく二人の甘い時間。新たに紡がれる物語でも、なつ美と瀧昌のどこまでも初々しく、もどかしい姿は変わらない。しかし、ともに歩んできた歳月の分だけ成長した二人の新しい一面も、秋の夜長を彩る楽しみとして、皆さまへお届けいたします。&lt;br&gt;再びお茶の間を優しく包み込む新ハートフル・昭和ラブコメをお楽しみに！
+                        好評の「仕事人」シリーズも第5弾を数え、第二次仕事人ブームの幕開きとなった。この作品では勇次、秀に代わるキャラクターとして自他共に認める必殺ファンの京本政樹が勇次のキャラクターを踏襲し、組紐屋の竜を華麗に演じた。また「必殺仕事人Ⅳ」第14話「主水節分の豆を食べる」で殺し屋・小平次を演じファンの間で大変な評価を得た村上弘明が、秀のキャラクターを踏襲し、花屋の政としてダイナミックな動きを披露してくれた。
                     &lt;/p&gt;
                     &lt;hr&gt;
                 &lt;/details&gt;
@@ -32,41 +32,125 @@
             &lt;table&gt;
                 &lt;th&gt;
                     &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月10日(木)22時54分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2026年12月17日(木)22時00分&lt;/div&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)09時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月21日(月)08時00分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月11日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレ玉&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epy8ww236r.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                政が昔なじみの音吉と出会った。様子のおかしい音吉の後をつけると、長屋で音吉の帰りを待っていたのは、かつての政の恋人・お涼だった。５年前、政とお涼は恋仲だったが、ある事件がきっかけで政は村を出た。今の音吉は土蔵破り辰蔵の一味。なんとか足を洗おうとしていたが…。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>龍王＜ヨンワン＞様のご加護_[第４８話　実の娘]</title>
+    <id>https://tver.jp/episodes/ep4mj3y3x3</id>
+    <updated>2026-12-11T06:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep4mj3y3x3" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srf6dtt3ph.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 龍王＜ヨンワン＞様のご加護
+                        &lt;a href="https://tver.jp/series/srf6dtt3ph" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        あなたと出会って、世界が色を取り戻す&lt;br&gt;&lt;br&gt;「秋のカノン」イ･ソヨン＆「福寿草」「偽りの雫」「白詰草」制作陣が集結！&lt;br&gt;度重なる困難に立ち向かうヒロインの怒涛のラブストーリー&lt;br&gt;&lt;br&gt;イ･ソヨン演じるチョンイは、幼い頃に起きた事件ですべての記憶を失い、引き取られた先で苦労を重ねながらも明るさを失わない前向きヒロイン。ピアニストの青年プンドと最悪の出会いを果たすも、徐々に心を通わせていく。プンドもまた過去に目の前で父親を失ったショックで、見るものすべてがモノクロに見える後遺症を抱えていた。しかしチョンイだけは色を帯びて見えることに気づき、反発しながらも惹かれていく。互いに辛い過去を抱えながらも、強くたくましく生きる２人。度重なる策略と罠で引き離されながらも数奇な縁で結ばれた２人の、深い愛と絆にトキメキ必至！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)06時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月09日(土)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月11日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : tvk&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep4mj3y3x3.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                ムシムの言葉から、ヨルメが自分の娘であることを確信したジナは、ショックで寝込んでしまう。その頃、ハッキュは美人図に固執するチョンイを見て、彼女の実の父親のことを明かそうと考えていた。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>AI EYES -AIクリエイティブの現在地-_[Found You]</title>
+    <id>https://tver.jp/episodes/epxx70x8hj</id>
+    <updated>2026-12-11T03:35:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epxx70x8hj" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srnk2nzbtk.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ AI EYES -AIクリエイティブの現在地-
+                        &lt;a href="https://tver.jp/series/srnk2nzbtk" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        AIクリエイターが切り拓く、新しい映像表現のショーケース番組。ドラマ、アニメーション、SF、MVなど、多彩な短編映像作品を通して、AIという新しい道具で生まれた表現と、その先にあるクリエイターたちの発想や挑戦を紹介します。AIが映す人間の想像力と、AI時代の表現の現在地、その未来をお届けします。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)03時35分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年06月09日(水)23時59分&lt;/div&gt;
                     &lt;/td&gt;
                 &lt;/th&gt;
                 &lt;th&gt;
                     &lt;td&gt;
                         &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : フジテレビ&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : TOKYO MX&lt;/div&gt;
                     &lt;/td&gt;
                 &lt;/th&gt;
             &lt;/table&gt;
             &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep7d50fsqe.jpg"&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epxx70x8hj.jpg"&gt;
             &lt;hr&gt;
             &lt;p&gt;
-                岡山駅で途中下車したいと話す瀧昌（本田響矢）。その理由は、なつ美（芳根京子）と一緒に島根県・美保関にある父の慰霊塔へ行くためだった。道中、鳥取県・米子の宿に一泊することになった二人は、夕食に並んだ立派なカニ鍋を堪能する。大きなカニを頬張りながら笑顔を交わし、旅ならではの穏やかで心温まるひとときを過ごす。&lt;br&gt;&lt;br&gt;しかし、なつ美は瀧昌のわずかな“変化”が気になり・・・。いつもよりほんの少しふさぎがちで、それでいていつも以上になつ美のことをじっと見つめる瀧昌。さらに夜、窓辺で物思いにふける瀧昌を見て、なつ美は思わず「美保関に行くことに、緊張していますか？」と優しく問いかける。この言葉を聞いた瀧昌は・・・。&lt;br&gt;&lt;br&gt;翌朝、二人は美保関へ無事にたどり着く。そしてなつ美にそっと背中を押され、慰霊塔の前までゆっくりと歩を進めた瀧昌は、父との久々の再会を静かにかみしめる。一方のなつ美も、海を眺めながら、会うことのできない瀧昌の父に思いをはせていた。かつて瀧昌の母はどのように夫の死を受け止めたのか、いつか自分にも“その日”が訪れるかもしれないという海軍の妻としての覚悟を、改めて心に刻むなつ美。やがて瀧昌は、なつ美に初めて父との思い出を語り始める―。
+                古い街の片隅で、一匹の猫が長い眠りについていたロボットと出会います。かつて研究者の助手として働いていたロボットは、目覚めた後も、以前と同じように仕事を続けようとします。しかし、自由気ままな猫と過ごすうちに、その日常は少しずつ変わり始めます。小さな出会いをきっかけに、忘れかけていた温もりと新たな居場所を見つけていく、心温まるアニメーション作品。
             &lt;/p&gt;
         &lt;/body&gt;    </content>
   </entry>
   <entry>
-    <title>アナログナース～デジタルってなんなんだよ!?～_[第8話 最終章～“御意”外科医が登場！消えた15分間の監視カメラ]</title>
-    <id>https://tver.jp/episodes/epaesusxg1</id>
-    <updated>2026-12-10T21:54:00+09:00</updated>
-    <link href="https://tver.jp/episodes/epaesusxg1" />
+    <title>ワンフォーオール・オールフォーマーダー_[第2話「制裁への恐怖」《ドラマフィル》]</title>
+    <id>https://tver.jp/episodes/ep8k6p8t00</id>
+    <updated>2026-12-11T01:59:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep8k6p8t00" />
     <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr3nt1h10j.jpg"&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srihu7105m.jpg"&gt;
             &lt;hr&gt;
             &lt;div&gt;
                 &lt;details&gt;
                     &lt;summary&gt;
-                        🎞️ アナログナース～デジタルってなんなんだよ!?～
-                        &lt;a href="https://tver.jp/series/sr3nt1h10j" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                        🎞️ ワンフォーオール・オールフォーマーダー
+                        &lt;a href="https://tver.jp/series/srihu7105m" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
                     &lt;/summary&gt;
                     &lt;p&gt;
-                        デジタル時代の盲点を暴く、新時代の痛快医療ドラマが開幕！&lt;br&gt;&lt;br&gt;主演【松下奈緒】×脚本【中園ミホ】&lt;br&gt;&lt;br&gt;舞台は、大AI時代に突入した医療現場。&lt;br&gt;高度なシステムが医療を管理する中に現れたのが、データに表れないわずかな異変に気づき、記録は手書きにこだわる。たとえ電気がなくても、バッテリーが切れても、システムが止まっても、患者を救える最強ナース・那須田灯だ。&lt;br&gt;ただし、そのナースの給料は――現金払い。&lt;br&gt;&lt;br&gt;なぜ彼女は“アナログ”にこだわるのか。その謎はだれも知らない……。
+                        マルチ商法詐欺グループ「Lions Book Network」略して「LBN」の研修に参加していた６人。しかし彼らの本当の目的は、「LBN」の社長・獅童を殺すことだった。恋人、友人、家族……大切な人の人生を壊してきた「LBN」に復讐するために、謎の人物「X」によって集められた６人。&lt;br&gt;「X」を含む６人は綿密な計画のもと、指示通りに行動し、無事に社長の殺害を果たしたはずだった──。しかし残された遺体の刺し傷は５つ。６人が刺したはずの「刺し傷」が、１つ足りなかった。&lt;br&gt;裏切者は誰だ？全員共犯のはずの密室で芽生える疑心暗鬼！&lt;br&gt;虚言と狂気が渦巻き、騙し合いの果てに衝撃の真実が暴かれるサスペンス！
                     &lt;/p&gt;
                     &lt;hr&gt;
                 &lt;/details&gt;
@@ -74,41 +158,41 @@
             &lt;table&gt;
                 &lt;th&gt;
                     &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月10日(木)21時54分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2026年12月17日(木)22時00分&lt;/div&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)01時59分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月22日(金)01時58分&lt;/div&gt;
                     &lt;/td&gt;
                 &lt;/th&gt;
                 &lt;th&gt;
                     &lt;td&gt;
                         &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : テレビ朝日&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : MBS&lt;/div&gt;
                     &lt;/td&gt;
                 &lt;/th&gt;
             &lt;/table&gt;
             &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epaesusxg1.jpg"&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep8k6p8t00.jpg"&gt;
             &lt;hr&gt;
             &lt;p&gt;
-                VIP患者・七沢重行（笠原秀幸）の容体急変の原因が、新米ナース・若松実来（原菜乃華）の投薬ミスによるものと疑われる中、フリーランス看護師・那須田灯（松下奈緒）は、看護師・遠山真七美（天野はな）の関与を疑い追及する。しかし真七美は、証拠がないと言い、取り合わない。&lt;br&gt;灯や看護師たち、そして外科医・神戸大五郎（津田健次郎）までもが真実を明らかにするべく調査を進めると、監視カメラの映像の記録が15分間だけ消えていることが判明する。実来への疑いは晴れないまま、真相の手がかりとなる消えた監視カメラ映像の調査が進められる一方、ある衝撃的な灯のフェイク動画がSNSに出回り、誹謗中傷が殺到。実来を守ろうとしていた灯自身が、窮地に立たされてしまう。&lt;br&gt;COO萬里小路かよ（冨永愛）は、元東帝大学病院の外科医・海老名敬（遠藤憲一）と偶然再会し、真七美に関する重要な証言を耳にする…！
+                《X》によって処理されているはずの獅童（和田聰宏）の遺体は残されたまま。そして、遺体に刺さったナイフの数は５本。首を刺すはずだった「６時の６番目」の裏切者を炙り出すため、探偵（桐山漣󠄁）は全員に自分の担当の犯行時間を自己申告させる。しかし、６人の中で申告時間が被るという一触即発の事態に…。証言が食い違い、「ルールを守れなかった場合は制裁を受ける」という《X》からの通達に怯える極限状態のなか、それぞれの思惑がぶつかり合う。さらにそこへパトカーが現れ６人の緊張は限界に──!?
             &lt;/p&gt;
         &lt;/body&gt;    </content>
   </entry>
   <entry>
-    <title>孤独のグルメ Season6_[第4話 東京都東大和市の上タンシオとカイノミ]</title>
-    <id>https://tver.jp/episodes/ep6ziv5f15</id>
-    <updated>2026-12-10T18:25:00+09:00</updated>
-    <link href="https://tver.jp/episodes/ep6ziv5f15" />
+    <title>一杯だけ、付き合って_[第一話「伊勢で出会った一杯」]</title>
+    <id>https://tver.jp/episodes/epa5dwvwpc</id>
+    <updated>2026-12-11T01:45:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epa5dwvwpc" />
     <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr1tn9u6sx.jpg"&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srpk7i2jt3.jpg"&gt;
             &lt;hr&gt;
             &lt;div&gt;
                 &lt;details&gt;
                     &lt;summary&gt;
-                        🎞️ 孤独のグルメ Season6
-                        &lt;a href="https://tver.jp/series/sr1tn9u6sx" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                        🎞️ 一杯だけ、付き合って
+                        &lt;a href="https://tver.jp/series/srpk7i2jt3" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
                     &lt;/summary&gt;
                     &lt;p&gt;
-                        主人公・井之頭五郎を演じるのは、個性的かつ実力派俳優、松重豊。SPA(スパ)!で人気沸騰中のマンガ「孤独のグルメ」がテレビ東京の水曜深夜に異色の連続グルメドラマとして誕生！&lt;br&gt;個人で輸入雑貨商を営む男・”井之頭　五郎（いのがしら　ごろう）”は、商用で日々いろいろな街を訪れる。そして一人、ふと立ち寄った店で食事をする。そこで、まさに言葉に表現できないようなグルメたちに出会うのであった…。ただ料理のうんちくを述べるのではなく、ひたすらに主人公の食事シーンと心理描写をつづり、ドキュメンタリーのように淡々とストーリーが流れていく原作人気マンガ、「孤独のグルメ」を実写化。&lt;br&gt;【キャスト】&lt;br&gt;井之頭　五郎…松重 豊 ほか&lt;br&gt;【コーナー出演】&lt;br&gt;久住昌之&lt;br&gt;【スタッフ】&lt;br&gt;原作： 『孤独のグルメ』作／久住昌之・画／谷口ジロー（扶桑社刊）&lt;br&gt;脚本： 田口佳宏　板坂 尚　&lt;br&gt;監督： 溝口憲司　宝来忠昭&lt;br&gt;音楽： 久住昌之&lt;br&gt;&lt;br&gt;©2012　久住昌之・谷口ジロー・扶桑社/テレビ東京
+                        全国を飛び回る独身広告営業マン・神谷恒一。仕事はできるが、恋愛には少し不器用な彼の何よりの楽しみは、出張先で出会うクラフトビールと、その土地ならではの絶品グルメ。仕事を終え、暖簾をくぐった先で、個性豊かな女性たちと出会う。美味しい一杯をきっかけに会話が弾み、心を通わせるうちに、淡い恋心が芽生えていく。しかし、自分の夢や人生を大切にする女性たちとの恋は、そう簡単には実らない。それでも、美味しいビールと料理は、彼の心を優しく癒してくれる。
                     &lt;/p&gt;
                     &lt;hr&gt;
                 &lt;/details&gt;
@@ -116,8 +200,176 @@
             &lt;table&gt;
                 &lt;th&gt;
                     &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月10日(木)18時25分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2026年12月24日(木)23時59分&lt;/div&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)01時45分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月08日(金)01時45分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : TOKYO MX&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epa5dwvwpc.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                広告代理店に勤める独身営業マン・神谷恒一は、仕事で伊勢を訪れる。多忙な日々を送る彼の楽しみは、出張先で地元のクラフトビールと美味しい料理を味わうこと。仕事を終えた恒一は、「伊勢角屋麦酒 内宮前店」の暖簾をくぐり、明るく人懐っこい店員・朝倉美咲と出会う。伊勢のペールエールや「ねこにひき」、牡蠣の土手鍋に舌鼓を打ちながら、二人は次第に打ち解けていく。伊勢をこよなく愛し、いつか自分の店を持ちたいと夢を語る美咲に、恒一は心を奪われる。そんな中、美咲から翌日の伊勢観光を案内したいと申し出が。久しく忘れていた恋のときめきを胸に、恒一は翌日への期待を膨らませる。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>私がひとりで生きてくなんて_[第7話]</title>
+    <id>https://tver.jp/episodes/epy6cpe9iw</id>
+    <updated>2026-12-11T01:30:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epy6cpe9iw" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srzec70vea.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 私がひとりで生きてくなんて
+                        &lt;a href="https://tver.jp/series/srzec70vea" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        主演は矢吹奈子、飯島寛騎（W主演）。矢吹奈子は本作がドラマ初W主演となる。&lt;br&gt;原作は「あなたがしてくれなくても」（累計発行部数1,000万部突破）のハルノ晴が描く同名漫画。&lt;br&gt;専業主婦の愛菜（矢吹奈子）は、ある日突然、夫から離婚を切り出される。職歴なし、資格なし、貯金もなし。「私がひとりで生きてくなんて」――途方に暮れる愛菜が出会ったのは、合理的で超現実主義者の税理士・岸本（飯島寛騎）だった。厳しい言葉を浴びせる岸本に反発しながらも、自分の力で生きる術を身につけていく愛菜。失敗して、騙されて、誰かに認められる喜びを知って、それでもまた傷ついて――。人生のどん底から始まる、人生のリスタートストーリー。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)01時30分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月18日(金)01時29分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : CBCテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epy6cpe9iw.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                「愛菜さんのために漫画を描く」――基山(岩城滉太)の突然の宣言に店は沸き立つが、愛菜(⽮吹奈⼦)の心に浮かんだのは岸本(飯島寛騎)だった。&lt;br&gt;一方の岸本も、愛菜に会うためクラブへ足を運ぶようになり、基山と楽しそうに話す彼女を前に、生まれて初めて嫉妬という感情に振り回される。&lt;br&gt;慣れない酒に酔った岸本は、ついに抑えてきた思いを愛菜に打ち明ける。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>ふったらどしゃぶり メロウレイン_[第6話「いつか二人で並ぶ未来」《ドラマ特区》]</title>
+    <id>https://tver.jp/episodes/epwx18ibyy</id>
+    <updated>2026-12-11T01:29:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epwx18ibyy" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr0f2l6673.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ ふったらどしゃぶり メロウレイン
+                        &lt;a href="https://tver.jp/series/sr0f2l6673" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        一通の間違いメールがきっかけで、お互いの“性の悩み”を共有し合っていた萩原一顕（武藤潤）と半井整（伊藤あさひ）。衝動的に身体を重ねたふたりは、それぞれのパートナーとの別れを経て、ついに互いの想いを確かめ合った――。あれから４ヶ月。大阪出向から帰ってきた一顕は、一人暮らしを始めた整の新居を訪れ、ついにふたりは“恋人同士”として結ばれる。二人で囲む食卓、何気ない会話――愛おしくもどこかすれ違う日常の中で、一顕が抱える元恋人への想いや、整が募らせる小さな嫉妬、そして互いの家族との関係や過去の記憶が、静かにふたりの心を揺らしていく。「恋をする順番」をすっ飛ばしていたふたりが、少しずつ、“自分たちだけの愛の形”を紡いでいく物語。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)01時29分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月18日(金)01時28分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : MBS&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epwx18ibyy.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                「鳩の首色のマフラーが欲しくなる時がある」。ランチの席で唐突につぶやく整に、笑う一顕。同性カップルにも住宅手当が出るという話題に、ふたりは言葉少なになる。そんな中、一顕の兄・一照（和田雅成）を含めた３人でお酒を飲むことに。しかし、一顕が元カノと別れた本当の理由や不器用な誠実さを一照に明かしたことで気まずい空気が漂い、すれ違いが生じてしまう。&lt;br&gt;自分たちの関係や居場所、そしてこれからの暮らしについて一人静かに思いを巡らせる整。一方の一顕もまた、整の何気ない言葉を覚えており気まずいまま迎えた数日後、一顕の耳に飛び込んできたのは、整が向かったはずの店の近くで火事が起きたという知らせ。整の名前を呼びながら、一顕は雨の中の街を走る。&lt;br&gt;何気ない毎日を、ふたりで重ねていくために――ふたりが選ぶ“これから”のかたちとは。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>女帝_[第８話・女帝への傷跡]</title>
+    <id>https://tver.jp/episodes/ep4icjv46c</id>
+    <updated>2026-12-11T01:29:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep4icjv46c" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srfdqspbyu.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 女帝
+                        &lt;a href="https://tver.jp/series/srfdqspbyu" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        立花彩香は熊本で暮らす普通の女子高生。&lt;br&gt;スナックを営む母親と2人、母子家庭だったが、平凡ながらも幸せな日常を送っていた。&lt;br&gt;しかし初恋相手の裏切りにより人生が一変する。&lt;br&gt;そして、その裏切りを金と権力の力で無かったことにしようとする者たち...。&lt;br&gt;時を同じくして母を病で亡くした彩香は、高校を退学すると熊本を離れ、水商売の世界に身を投じると、自分の人生を踏みにじった権力社会への復讐を誓う。&lt;br&gt;金も権力も持たない彩香が、女という武器を使い、”夜の世界”に君臨する“女帝”へと成りあがっていく―。&lt;br&gt;政治家も、実業家も、ヤクザさえも、美貌と知性、そして復讐心で魅了する彩香。&lt;br&gt;その先にあるのは愛か―。それとも破滅か―。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)01時29分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月18日(金)00時58分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : 読売テレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep4icjv46c.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                突然の襲撃事件から大翔辰紘（木ノ本嶺浩）を庇い、重傷を負ってしまった彩香（齊藤なぎさ）。生死の境をさまよう中、夢の中で亡き母・麻里子（小沢真珠）と再会した彩香は、自らの原点と「女帝になる」という覚悟を改めて胸に刻む。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>ライフトレード_[第10話 キャバ嬢と主婦が共闘！洗脳母と決別！]</title>
+    <id>https://tver.jp/episodes/epzm5cv1pi</id>
+    <updated>2026-12-11T01:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epzm5cv1pi" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr4ajqylbq.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ ライフトレード
+                        &lt;a href="https://tver.jp/series/sr4ajqylbq" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        ＼馬場ふみか×真木よう子／&lt;br&gt;自由奔放なキャバ嬢のアンコと、モラハラ夫に怯える主婦のレイ。交わるはずのない2人が雷に打たれて入れ替わったことをきっかけに、それぞれの人生が大きく変化していく、衝撃のヒューマンドラマ！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)01時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月18日(金)00時59分&lt;/div&gt;
                     &lt;/td&gt;
                 &lt;/th&gt;
                 &lt;th&gt;
@@ -128,10 +380,220 @@
                 &lt;/th&gt;
             &lt;/table&gt;
             &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep6ziv5f15.jpg"&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epzm5cv1pi.jpg"&gt;
             &lt;hr&gt;
             &lt;p&gt;
-                井之頭五郎（松重豊）は、仕事で国分寺に来たついでに、東大和市駅に立ち寄る。怪我をした知り合いの真理子（手塚理美）を見舞うためだ。中学3年生になった息子・武（福地叶成）の成長ぶりに驚く五郎。真理子の一言は五郎を困惑させるのだった……。見舞いを終え、五郎は腹ごしらえをしようと店を探すが、中々見つからない。そんな中、真理子の息子・武の「肉が食べたい」の一言を思い出してしまい――。　［期間限定無料配信］　テレビ東京にて毎週月曜～木曜夕方5時45分より放送中！／ＢＳテレ東にて毎週日曜夕方6時15分より放送中！※放送時刻は予告なく変更する場合がございます。
+                不安を抱えつつも母を大好きでいるという希子（青山姫乃）の本音を、入れ替わったままの姿で聞いたアンコ＜玲＞（馬場ふみか）は思わず涙する。その後、八代家へ潜入したアンコとレイ＜杏子＞（真木よう子）は母・恵（伊勢志摩）と鉢合わせてしまう！2人は心をひとつにしてアンコは恵が敷いたレールからの決別を宣言！さらに聡一（山崎樹範）がアンコに手切れ金100万円を渡しレイとの仲を引き裂こうとする中、真里亞（遊井亮子）がレイの仕草から入れ替わりの違和感に気づきはじめる！　［期間限定無料配信］　テレビ東京にて10月8日(木)スタート！毎週木曜深夜24時30分より放送！
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>営業ですから_[第6話 ＜放送版＞「俺たちの関係」]</title>
+    <id>https://tver.jp/episodes/epyq37sfin</id>
+    <updated>2026-12-11T01:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epyq37sfin" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srbdcfjrba.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 営業ですから
+                        &lt;a href="https://tver.jp/series/srbdcfjrba" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        「俺らがイチャイチャしてたら無敵なんじゃね？」&lt;br&gt;女の子にモテるため、大学イチのイケメン・一清と“仲良しカップル”を演じる廉。&lt;br&gt;キスもハグも、すべてはモテるための「営業」のはずだった――。&lt;br&gt;ところがある日、一清から突然、本気のキスをされてしまう。&lt;br&gt;「これも営業ですから」&lt;br&gt;そう言われても、今までとは明らかに違う距離感と、一清の独占欲に廉は戸惑い始める。&lt;br&gt;営業だったはずの関係が、いつしか本物の恋に変わっていく――。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)01時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月18日(金)00時30分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : BSフジ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epyq37sfin.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                「……俺らの関係って、なんだっけ？」&lt;br&gt;「同じ学部の友達じゃないの？」&lt;br&gt;夏の旅行を経て、一清は自分だけのものだと信じていた廉。ところが、甘い時間を重ねてきた相手から返ってきたのは、あまりにもあっさりした「友達」という言葉だった。&lt;br&gt;好きだと言ったのに。あんなに優しく触れるのに。&lt;br&gt;俺たち、恋人じゃなかったの――？&lt;br&gt;そんな中、留学から戻った“伝説の美少女”・穂住先輩が現れる。一清と親しく話す姿に胸をざわつかせる廉だったが、彼女が連絡先を知りたがっていたのは、なんと廉のほう。しかし一清は、引き止めるどころか「お前がいいなら、いいよ」と告げる。&lt;br&gt;嫉妬もしないのは、信じているから？それとも、どうでもいいから？&lt;br&gt;一清の気持ちを知りたい廉は、彼が働いているという会員制バーへ。そこで目にしたのは、年上の男性に抱きしめられる一清の姿だった。&lt;br&gt;誰より近くにいたはずなのに、俺は君のことを何も知らない。&lt;br&gt;膨らむ疑いと、聞けない本音。傷ついた廉は、スマホに残された穂住先輩の連絡先を開く――。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>ダウト ‐15年目の復讐‐_[第１１話【真犯人の正体】]</title>
+    <id>https://tver.jp/episodes/epl52eu4kg</id>
+    <updated>2026-12-11T00:54:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epl52eu4kg" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srxnl0sfnw.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ ダウト ‐15年目の復讐‐
+                        &lt;a href="https://tver.jp/series/srxnl0sfnw" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        新木曜ドラマ「ダウト‐15年目の復讐-」&lt;br&gt;２０２６年１０月１日（木）２３：５９ 初回スタート　全１３話&lt;br&gt;&lt;br&gt;連続殺人犯“コウモリ”に親を奪われた姉弟。&lt;br&gt;１５年の時を経て、止まっていた事件が再び動き出す—&lt;br&gt;登場人物、総勢２５名の容疑者候補！&lt;br&gt;嘘にまみれた真実……真犯人“コウモリ”は誰だ！？
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)00時54分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月17日(木)23時58分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : 読売テレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epl52eu4kg.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                連続殺人犯“コウモリ”に親を奪われた姉弟。&lt;br&gt;１５年の時を経て、止まっていた事件が再び動き出す—&lt;br&gt;登場人物、全員”容疑者”候補！&lt;br&gt;嘘にまみれた真実……真犯人“コウモリ”は誰だ！？&lt;br&gt;&lt;br&gt;楓（仁村紗和）と雪路（佐藤大樹）は、ついに薬物“BD“の研究施設にたどり着いた。&lt;br&gt;しかし、そこで衝撃的な情報を知ることに。まさかの人物がBD研究の責任者だったのだ。&lt;br&gt;驚きを隠せない楓。すると耳鳴りが始まり、ある記憶がフラッシュバックして――。&lt;br&gt;一方、雪路は大きなショックを受けつつも、「ここで終わるわけにはいかない」と前を向く。&lt;br&gt;ところが予期せぬ事態が発生してしまう！&lt;br&gt;果たしてこの人物が“本当のコウモリ”なのか？&lt;br&gt;楓は疑惑の人物の元に急ぐが、ある嫌な予感が胸をよぎって……！？&lt;br&gt; &lt;br&gt;木曜ドラマ「ダウト‐15年目の復讐-」&lt;br&gt;２０２６年１０月１日（木）２３：５９スタート　全１３話
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>君は夏のなか_[第11話 夏、この胸の痛み]</title>
+    <id>https://tver.jp/episodes/eporfnvteg</id>
+    <updated>2026-12-11T00:30:01+09:00</updated>
+    <link href="https://tver.jp/episodes/eporfnvteg" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr7gs7svfk.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 君は夏のなか
+                        &lt;a href="https://tver.jp/series/sr7gs7svfk" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        奥智哉×杢代和人 Ｗ主演！「俺たちの物語は、あの夏からはじまった。」BL界でピュアな作品の代表格として瞬く間に話題となり、何度も重版を重ねた人気作を初の実写ドラマ化！共通の趣味を持つ男子高校生、渉と千晴のひと夏の恋愛模様を甘く爽やかに描いた、夏の暑さも吹き飛ばす、清涼感あふれる青春恋愛劇が、この夏開幕！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)00時30分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月18日(金)00時29分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : ＢＳテレ東&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/eporfnvteg.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                映画「青写真」の聖地へやってきた渉（奥智哉）と千晴（杢代和人）。誘ってくれた秋吉（今井柊斗）や、偶然出会った新見（大下ヒロト）と共に四人で行動することに。千晴に留学の真相を確かめたい渉だったが、過去のようにまた黙って去られる恐怖と不安から踏み出せずにいた。隠し事への不信感とすれ違う想いから、次第に距離が開いていく二人…。そんな中、展望台を探して一人山道へ入った渉は足を滑らせてしまい――。　［期間限定無料配信］
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>嘘をついた私たち_[Last Episode【嘘】]</title>
+    <id>https://tver.jp/episodes/ep3dkmnse0</id>
+    <updated>2026-12-11T00:30:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep3dkmnse0" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sroa2eb94p.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 嘘をついた私たち
+                        &lt;a href="https://tver.jp/series/sroa2eb94p" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        思いもしなかった、ほんの小さな嘘が私たちの友情を切り裂くなんて…。&lt;br&gt;&lt;br&gt;幼なじみの桜（渡邉美穂）、三田（砂田将宏）、すず（浅川梨奈）、みの（池田匡志）。25歳になった4人は、それぞれの人生を歩みながらも、変わらない友情で結ばれていた。&lt;br&gt;しかし、すずとみのの結婚報告をきっかけに、4人の関係は少しずつ崩れ始める。&lt;br&gt;長年積み重ねられた嘘と秘密。&lt;br&gt;桜とみのの秘密の「おまじない」。 &lt;br&gt;すずと三田の秘密の「カンケイ」。&lt;br&gt;誰にも言えなかった本音。守りたかった関係。そして、隠し続けてきた嘘。&lt;br&gt;秘密が明らかになるたび、友情は切り裂かれ、愛情はねじれていく。&lt;br&gt;&lt;br&gt;「幼なじみ4人全員、嘘つき」。&lt;br&gt;&lt;br&gt;人間の“裏の顔”をあぶり出す恋愛サスペンス。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)00時30分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月18日(金)00時29分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレビ大阪&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep3dkmnse0.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                幼なじみの桜（渡邉美穂）、三田（砂田将宏）、すず（浅川梨奈）、みの（池田匡志）。&lt;br&gt;すずとみのの結婚をきっかけに、4人の関係が少しずつ狂い始める恋愛サスペンス。&lt;br&gt;&lt;br&gt;みのがすずの妊娠を知れば、自分は選ばれないかもしれない。&lt;br&gt;そう不安を募らせた桜は、百春（阿久津仁愛）の言葉に背中を押され、「なりたい自分」を手に入れるため美容整形に踏み切る。&lt;br&gt;後日、すずの妊婦検診に付き添う桜。お腹の子は女の子だとわかる。&lt;br&gt;どこか浮かない表情を見せるすずに、なぜ関係を持った男性との写真を集めていたのか尋ねる。&lt;br&gt;帰り道、桜は自分の本心も整形のことも見透かされ、感情を抑えきれなくなり、思わずすずを突き飛ばしてしまう――。&lt;br&gt;嫉妬、執着、劣等感、そして報われない想い。&lt;br&gt;桜が下す決断とは――。&lt;br&gt;そして嘘を重ねた幼なじみ4人が迎える未来とは――。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>赤灯えれじい_[第10話 チーコ、惑う]</title>
+    <id>https://tver.jp/episodes/ep0w80adfd</id>
+    <updated>2026-12-11T00:30:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep0w80adfd" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr2b8v7b2p.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 赤灯えれじい
+                        &lt;a href="https://tver.jp/series/sr2b8v7b2p" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        実家暮らしで無職のヘタレ青年・サトシ（黒崎煌代）は、母親に急かされ交通誘導のバイトを始める。そこで出会ったのは、金髪で喧嘩っ早いヤンキー娘・チーコ（鳴海唯）。最初はビビっていたサトシだが、心優しい彼女に惹かれ、やがて彼女を守ろうと奮闘する。ヘタレ青年の真っ直ぐな想いが、2人の距離を変えていく。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)00時30分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月18日(金)00時29分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月10日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレ東&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep0w80adfd.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                「会いたいんや」…ユーサク（UTA）から突然かかってきた電話。チーコ（鳴海唯）は動揺しながらも、サトシ（黒崎煌代）に告げず会いに行ってしまう。過去を謝罪するユーサクに、チーコはため込んできた感情を爆発させる。揉み合いになり警察に追われる二人が、逃げ込んだ先はラブホテルだった。一方、チーコの様子が気になるサトシは冗談半分で浮気を疑うが、返ってきたのは予想外の反応で…。二人の関係が大きく揺らぎ始める。　［期間限定無料配信］　テレビ東京にて10月8日(木)スタート！毎週木曜深夜24時より放送！
             &lt;/p&gt;
         &lt;/body&gt;    </content>
   </entry>
