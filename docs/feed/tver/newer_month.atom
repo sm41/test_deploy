@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-12T02:05:55+09:00</updated>
+  <updated>2026-12-12T10:06:06+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>メ～テレシネマ_[マリー・アントワネットに別れをつげて]</title>
+    <id>https://tver.jp/episodes/ep3pj9izl3</id>
+    <updated>2026-12-12T05:23:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep3pj9izl3" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srkuxjshoy.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ メ～テレシネマ
+                        &lt;a href="https://tver.jp/series/srkuxjshoy" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        毎週金曜日深夜１時30分放送の「メ～テレシネマ」の中からとっておきの作品を配信します！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月12日(土)05時23分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月09日(土)03時22分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月11日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : メ〜テレ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep3pj9izl3.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                1789年7月14日、優雅な朝を迎えたはずのベルサイユが、1枚の紙に震える。バスティーユが陥落し、王妃とその寵愛を受けるポリニャック夫人の名前も載った286名のギロチンリストが発表されたのだ。&lt;br&gt;「ずっとおそばに。」朗読係のシドニーは心酔する王妃への忠誠を誓うが、王妃からは思いもよらぬ頼みを命ぜられる。「いいえ、あなたは私の大切な人、ポリニャック夫人の身代わりに。」身を引き裂く嫉妬、生命の危険──果たして、シドニーの運命は──？
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>赤灯えれじい_[第1話 サトシ、チーコに出会う]</title>
     <id>https://tver.jp/episodes/ep9eujcgkg</id>
@@ -258,48 +300,6 @@
             &lt;hr&gt;
             &lt;p&gt;
                 妻の久子（十朱）とともに探偵事務所を営む幸雄（古谷）は、5カ月前、会社重役の妻・美保（斉藤）から夫・山西（鶴見）の浮気調査を依頼される。しかし幸雄は調査を進めるうち、美保と関係を持ってしまう。そんな中、偶然にも今度は山西から久子に、美保に対する浮気調査の依頼が。幸雄は何も知らず相談してくる久子の話を聞く一方、久子の目をかいくぐり美保との関係を続ける。が、ある日、久子から山西宅のドアから顔を出す自分の写真を突きつけられ...。
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>恋の花が咲きました～2人はパトロール中～（放送版）_[第8話]</title>
-    <id>https://tver.jp/episodes/ep810xdzz6</id>
-    <updated>2026-12-11T17:00:00+09:00</updated>
-    <link href="https://tver.jp/episodes/ep810xdzz6" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr9sut9a0z.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ 恋の花が咲きました～2人はパトロール中～（放送版）
-                        &lt;a href="https://tver.jp/series/sr9sut9a0z" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        新人警官になったシングルマザー グンファ（イム・スヒャン）＆エリート警官 テジン（ト・ジハン）＆警察庁長官の姪 ウンジュ（パク・ギュリ）が繰り広げる三角関係も見どころ！&lt;br&gt;犯罪、家庭内暴力などを解決していく中で‘正義’と‘家族の愛’とは何かを描くヒューマンストーリー。
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月11日(金)17時00分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2027年06月11日(金)16時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月11日(金)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : BSフジ&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep810xdzz6.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                ギョンアはサンチョルに説得され、看護ヘルパーを続けることに。&lt;br&gt;一方、グンファを訴えたヒョンスの父親は逮捕されグンファの疑いは晴れるが、監査を担当したファン調査官はテジンと以前に何か経緯があったようで、テジンとの間には一触即発の空気が流れる。&lt;br&gt;ドヒョンはジェヒに、ファン調査官を紹介するよう言いつける。&lt;br&gt;そんな中、宣伝プランで盛り上がるスヒョクとボラ。&lt;br&gt;友達になろうと言うスヒョクに、ボラは少し複雑な気分で…。
             &lt;/p&gt;
         &lt;/body&gt;    </content>
   </entry>
