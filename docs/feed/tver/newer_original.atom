@@ -2,53 +2,11 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/original</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-13T22:05:49+09:00</updated>
+  <updated>2026-12-14T00:05:52+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_original.atom" />
-  <entry>
-    <title>睨めば恋_[【スペシャルインタビュー】W主演　八神遼介×原田旺慈]</title>
-    <id>https://tver.jp/episodes/epj0iyiq25</id>
-    <updated>2026-12-13T12:00:00+09:00</updated>
-    <link href="https://tver.jp/episodes/epj0iyiq25" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr9okyakn9.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ 睨めば恋
-                        &lt;a href="https://tver.jp/series/sr9okyakn9" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        累計発行部数42万部の人気原作、ゆくえ萌葱「睨めば恋」（海王社「 GUSH COMICS 」刊）が待望のドラマ化。生徒会所属の優等生が学園一のヤンキーに睨まれたことから始まる学園ヤンキーラブ。ド直球チワワ 系男子役に八神遼介（ICEx）、ピュアヤンキー役に原田旺慈（SEVENIC）が決定。連続ドラマ初主演の2人がW主演！見見た目と中身にギャップがある二人が織りなす不器用でキュートなピュアラブストーリー。
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月13日(日)12時00分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2027年04月04日(日)23時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : &lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : ABCテレビ&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epj0iyiq25.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                ★1月23日（土）放送スタート！見逃しを防ぐ便利なお気に入り登録を★&lt;br&gt;&lt;br&gt;お互いの印象は？&lt;br&gt;初主演の意気込みは？&lt;br&gt;現場での過ごし方は？&lt;br&gt;ドラマ放送前にW主演のお二人にいろいろ聞きました！&lt;br&gt;これを見れば、ドラマがもっと楽しめる！
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
 </feed>
