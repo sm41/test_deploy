@@ -2,11 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/original</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-13T02:06:06+09:00</updated>
+  <updated>2026-12-13T10:05:56+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_original.atom" />
+  <entry>
+    <title>獄中捜査～死者の最期を視る男～_[GACKT＆松本まりか 初対面の瞬間に密着！禁断のバディ誕生！]</title>
+    <id>https://tver.jp/episodes/ep9w7rehc9</id>
+    <updated>2026-12-13T05:30:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep9w7rehc9" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srdsc1f33x.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 獄中捜査～死者の最期を視る男～
+                        &lt;a href="https://tver.jp/series/srdsc1f33x" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        GACKT×松本まりか&lt;br&gt;豪華W主演でお届けする&lt;br&gt;1月スタートの新ドラマ！&lt;br&gt;&lt;br&gt;難航する殺人事件の捜査に行き詰まった警察が&lt;br&gt;最後に頼ったのは、檻の中の殺人犯だったーー！？&lt;br&gt;&lt;br&gt;真実を愚直に追う孤高の刑事・ 桜井静流（松本まりか）と、&lt;br&gt;“死者の最期の記憶を視る”獄中の特殊能力者・鏡光世（GACKT）がバディを組み、&lt;br&gt;難事件を解決していく特殊能力サスペンス。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月13日(日)05時30分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年03月07日(日)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : &lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : ABCテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep9w7rehc9.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                GACKT×松本まりか&lt;br&gt;豪華W主演でお届けする特殊能力サスペンス！&lt;br&gt;&lt;br&gt;張り詰める緊張感…！&lt;br&gt;ハラハラドキドキの初接触の瞬間を大公開！&lt;br&gt;さらに禁断バディでの初トークも！&lt;br&gt;&lt;br&gt;Q.お互いの第一印象は？？&lt;br&gt;Q.もし特殊能力が使えるなら？？&lt;br&gt;Q.人生で忘れない記憶は？？&lt;br&gt;&lt;br&gt;などなど、まさかの回答で初対面の二人が予想外の大共鳴！？
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
 </feed>
