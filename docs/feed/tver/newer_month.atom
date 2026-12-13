@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-14T00:05:52+09:00</updated>
+  <updated>2026-12-14T02:06:39+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>SQUALL_[#9 スコールの果てに見える空]</title>
+    <id>https://tver.jp/episodes/epwn5svemm</id>
+    <updated>2026-12-14T01:55:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epwn5svemm" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srq0nw99e2.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ SQUALL
+                        &lt;a href="https://tver.jp/series/srq0nw99e2" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        日本の連続ドラマ史上初、全話シンガポールロケメインの&lt;br&gt;日本・シンガポール外交関係樹立60周年記念ドラマ「SQUALL」&lt;br&gt;2026年10月18日スタート　毎週日曜深夜0時10分放送&lt;br&gt;&lt;br&gt;４年前の記憶を失ったサクラ（莉子）は、婚約者・瑛太（吉澤要人）の転勤のため、シンガポールで新生活を始めていた。そこで出会ったシンガポール人男性・ルンとは初対面のはずなのに、なぜか昔から知っているような懐かしい感覚に襲われて…。多様な文化が息づくシンガポールの街並みをバックに、国境と時を越えて紡がれる切なくも美しいラブストーリー。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月14日(月)01時55分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月21日(月)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月13日(日)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : ABCテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epwn5svemm.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                ４年前の“真実”が蘇り、自分が帰るべき場所を見失ったサクラ（莉子）。&lt;br&gt;&lt;br&gt;行き場をなくしスコールに打たれたサクラが立ち寄ったのは、&lt;br&gt;シウファン（エイミー・ジェイ・チェン）の店だった。&lt;br&gt;「雨宿りする場所は家とは限らない。雨が上がってから、帰る場所を決めればいい」。&lt;br&gt;&lt;br&gt;サクラの帰りを待ち続ける瑛太（吉澤要人）、&lt;br&gt;記憶を失くしたままサクラを愛したルン（グレン・ヨン）、&lt;br&gt;そして４年のあいだルンを待ち続けていたレイ（レジーナ・リム）。&lt;br&gt;&lt;br&gt;それぞれが、自分自身と向き合っていく中、&lt;br&gt;降り続けるスコールの果てに、&lt;br&gt;サクラが自分で決めた“帰る場所”とは――。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>鬼女の棲む家_[７話　背徳の報い　壊れる家族]</title>
     <id>https://tver.jp/episodes/epd1gbfy0v</id>
