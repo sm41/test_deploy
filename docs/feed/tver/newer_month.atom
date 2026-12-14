@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-14T18:06:00+09:00</updated>
+  <updated>2026-12-14T20:06:04+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>孤独のグルメ Season6_[第5話 東京都世田谷区太子堂の回転寿司]</title>
+    <id>https://tver.jp/episodes/eppld3m4qb</id>
+    <updated>2026-12-14T18:25:00+09:00</updated>
+    <link href="https://tver.jp/episodes/eppld3m4qb" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr1tn9u6sx.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 孤独のグルメ Season6
+                        &lt;a href="https://tver.jp/series/sr1tn9u6sx" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        主人公・井之頭五郎を演じるのは、個性的かつ実力派俳優、松重豊。SPA(スパ)!で人気沸騰中のマンガ「孤独のグルメ」がテレビ東京の水曜深夜に異色の連続グルメドラマとして誕生！&lt;br&gt;個人で輸入雑貨商を営む男・”井之頭　五郎（いのがしら　ごろう）”は、商用で日々いろいろな街を訪れる。そして一人、ふと立ち寄った店で食事をする。そこで、まさに言葉に表現できないようなグルメたちに出会うのであった…。ただ料理のうんちくを述べるのではなく、ひたすらに主人公の食事シーンと心理描写をつづり、ドキュメンタリーのように淡々とストーリーが流れていく原作人気マンガ、「孤独のグルメ」を実写化。&lt;br&gt;【キャスト】&lt;br&gt;井之頭　五郎…松重 豊 ほか&lt;br&gt;【コーナー出演】&lt;br&gt;久住昌之&lt;br&gt;【スタッフ】&lt;br&gt;原作： 『孤独のグルメ』作／久住昌之・画／谷口ジロー（扶桑社刊）&lt;br&gt;脚本： 田口佳宏　板坂 尚　&lt;br&gt;監督： 溝口憲司　宝来忠昭&lt;br&gt;音楽： 久住昌之&lt;br&gt;&lt;br&gt;©2012　久住昌之・谷口ジロー・扶桑社/テレビ東京
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月14日(月)18時25分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月28日(月)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月14日(月)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレ東&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/eppld3m4qb.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                井之頭五郎（松重豊）は三軒茶屋にあるステンドグラス店へ。店に到着すると店長の彩（山下リオ）が泣いていた。彩の涙には意外な理由が――。そこに現れた彩の祖父・次郎（若林豪）は熱心に五郎を釣りに誘う。それを見た彩は……。店を後にした五郎は、釣りの話で、すっかり腹が減ってしまう。店を探し歩いていると、≪回転寿司屋≫を発見。レーンの上を回る多彩な寿司に五郎は――。　［期間限定無料配信］　テレビ東京にて毎週月曜～木曜夕方5時45分より放送中！／ＢＳテレ東にて毎週日曜夕方6時15分より放送中！※放送時刻は予告なく変更する場合がございます。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>ワカコ酒 Season6_[第2夜 大人中華も町中華も]</title>
     <id>https://tver.jp/episodes/ep8nbmvqfo</id>
@@ -426,90 +468,6 @@
             &lt;hr&gt;
             &lt;p&gt;
                 神童といわれる三味線弾き木阿弥が三味線棹屋流の家元佐理衛門と弾き比べをすることになった。その木阿弥が立花藩江戸家老小野寺らの鉄砲密造の相談を小耳にはさんだ。佐理衛門の妹お千代に惚れている木阿弥は、お千代との結婚資金ほしさに小野寺らをゆすった。が、毒殺され、お千代も危ない。竜が小野寺の悪事を知る。
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>龍王＜ヨンワン＞様のご加護_[第４９話　誘拐罪]</title>
-    <id>https://tver.jp/episodes/eph4cxggwv</id>
-    <updated>2026-12-14T06:00:00+09:00</updated>
-    <link href="https://tver.jp/episodes/eph4cxggwv" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srf6dtt3ph.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ 龍王＜ヨンワン＞様のご加護
-                        &lt;a href="https://tver.jp/series/srf6dtt3ph" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        あなたと出会って、世界が色を取り戻す&lt;br&gt;&lt;br&gt;「秋のカノン」イ･ソヨン＆「福寿草」「偽りの雫」「白詰草」制作陣が集結！&lt;br&gt;度重なる困難に立ち向かうヒロインの怒涛のラブストーリー&lt;br&gt;&lt;br&gt;イ･ソヨン演じるチョンイは、幼い頃に起きた事件ですべての記憶を失い、引き取られた先で苦労を重ねながらも明るさを失わない前向きヒロイン。ピアニストの青年プンドと最悪の出会いを果たすも、徐々に心を通わせていく。プンドもまた過去に目の前で父親を失ったショックで、見るものすべてがモノクロに見える後遺症を抱えていた。しかしチョンイだけは色を帯びて見えることに気づき、反発しながらも惹かれていく。互いに辛い過去を抱えながらも、強くたくましく生きる２人。度重なる策略と罠で引き離されながらも数奇な縁で結ばれた２人の、深い愛と絆にトキメキ必至！
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月14日(月)06時00分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2027年01月12日(火)23時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月14日(月)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : tvk&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/eph4cxggwv.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                ヨルメを誘拐した罪でムシムに告訴され、逮捕されるジナ。ムシムは、ジナはヨルメの母親だろうと詰め寄るが、ジナは否定する。ピルドゥが自分を見捨てる気であることを知ったジナは、ドッキを使ってピルドゥに脅しをかける。
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>SQUALL_[#9 スコールの果てに見える空]</title>
-    <id>https://tver.jp/episodes/epwn5svemm</id>
-    <updated>2026-12-14T01:55:00+09:00</updated>
-    <link href="https://tver.jp/episodes/epwn5svemm" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srq0nw99e2.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ SQUALL
-                        &lt;a href="https://tver.jp/series/srq0nw99e2" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        日本の連続ドラマ史上初、全話シンガポールロケメインの&lt;br&gt;日本・シンガポール外交関係樹立60周年記念ドラマ「SQUALL」&lt;br&gt;2026年10月18日スタート　毎週日曜深夜0時10分放送&lt;br&gt;&lt;br&gt;４年前の記憶を失ったサクラ（莉子）は、婚約者・瑛太（吉澤要人）の転勤のため、シンガポールで新生活を始めていた。そこで出会ったシンガポール人男性・ルンとは初対面のはずなのに、なぜか昔から知っているような懐かしい感覚に襲われて…。多様な文化が息づくシンガポールの街並みをバックに、国境と時を越えて紡がれる切なくも美しいラブストーリー。
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月14日(月)01時55分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2026年12月21日(月)23時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月13日(日)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : ABCテレビ&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epwn5svemm.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                ４年前の“真実”が蘇り、自分が帰るべき場所を見失ったサクラ（莉子）。&lt;br&gt;&lt;br&gt;行き場をなくしスコールに打たれたサクラが立ち寄ったのは、&lt;br&gt;シウファン（エイミー・ジェイ・チェン）の店だった。&lt;br&gt;「雨宿りする場所は家とは限らない。雨が上がってから、帰る場所を決めればいい」。&lt;br&gt;&lt;br&gt;サクラの帰りを待ち続ける瑛太（吉澤要人）、&lt;br&gt;記憶を失くしたままサクラを愛したルン（グレン・ヨン）、&lt;br&gt;そして４年のあいだルンを待ち続けていたレイ（レジーナ・リム）。&lt;br&gt;&lt;br&gt;それぞれが、自分自身と向き合っていく中、&lt;br&gt;降り続けるスコールの果てに、&lt;br&gt;サクラが自分で決めた“帰る場所”とは――。
             &lt;/p&gt;
         &lt;/body&gt;    </content>
   </entry>
