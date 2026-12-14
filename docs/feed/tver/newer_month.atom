@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-15T00:06:11+09:00</updated>
+  <updated>2026-12-15T02:06:09+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>十六夜膳房 -いざよいぜんぼう-_[#10「りんごとフライドポテト」]</title>
+    <id>https://tver.jp/episodes/epq0hfazex</id>
+    <updated>2026-12-15T00:54:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epq0hfazex" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srne6nwihe.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 十六夜膳房 -いざよいぜんぼう-
+                        &lt;a href="https://tver.jp/series/srne6nwihe" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        中国・韓国で話題の人気小説を、世界初の映像化！&lt;br&gt;切なくてほろ苦いヒューマン・グルメ・ファンタジー開幕！&lt;br&gt;&lt;br&gt;「ようこそ、黄泉の食堂へ」&lt;br&gt;&lt;br&gt;十六夜(いざよい)とは、満月の次の日、わずかに欠け始めた月のこと。&lt;br&gt;&lt;br&gt;人は亡くなると、『黄泉の食堂』へと導かれます。&lt;br&gt;そこには、孟婆(もうば)と呼ばれる料理人がおり、&lt;br&gt;死者は“人生で最も忘れられない料理”を注文します。&lt;br&gt;&lt;br&gt;人生は十六夜のように、不完全。&lt;br&gt;後悔や未練はつきものです。&lt;br&gt;孟婆は、その一皿で死者を癒し、&lt;br&gt;後悔や未練、しがらみから解放し、彼らを来世へ旅立たせます。&lt;br&gt;これは、どこか欠けた不完全な人生を、最後に料理で満たす物語。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月15日(火)00時54分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月12日(火)00時23分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月14日(月)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : 日テレ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epq0hfazex.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                死者に“最後の一皿”を振る舞う料理人・孟婆(中村蒼)は、自分の正体に関する真実を知って、混乱。そんな中、飼い猫と共に亡くなった青年・英佑(曽田陵介)がやってくる。恋人(菅井友香)の好物・フライドポテトを注文した英佑は、やり残したあることを思い出し、ひとつの決断をする。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>こちら予備自衛英雄補?!_[8話　ナガレがサエに愛の告白!?]</title>
     <id>https://tver.jp/episodes/epgmun49f4</id>
