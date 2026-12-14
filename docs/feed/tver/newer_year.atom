@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/year</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-14T20:06:04+09:00</updated>
+  <updated>2026-12-14T22:05:59+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_year.atom" />
+  <entry>
+    <title>シュガードッグライフ_[#５　恋が実るお弁当]</title>
+    <id>https://tver.jp/episodes/ep18pr8wl0</id>
+    <updated>2026-12-14T20:30:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep18pr8wl0" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srzpgnldmq.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ シュガードッグライフ
+                        &lt;a href="https://tver.jp/series/srzpgnldmq" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        天然たらしなおまわりさん×料理上手な大学生&lt;br&gt;おうちごはんから始まるじわキュンラブ
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月14日(月)20時30分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月14日(木)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 2024年放送&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : ABCテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep18pr8wl0.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                天沢（多和田任益）からデートに誘われた唯純（田中洸希）は、料理サークルで恋が実るという伝説のあるミートボール弁当を準備するのだった。熱心にお弁当を作る唯純を不信に思った親友の陽平（植村颯太）と東海林（楽駆）は、心配してあとをつけていた。&lt;br&gt;デートで天沢との距離が近付き、ドキドキする唯純。お弁当を握りしめ「もしかしたら天沢さんと付き合えるかも」と期待をつのらせるのだったが、天沢の苦手な食べ物を聞いてしまい…&lt;br&gt;&lt;br&gt;＝＝＝＝＝配信スケジュール＝＝＝＝＝&lt;br&gt;12月10日(木)夜8時30分～　#1&lt;br&gt;12月11日(金)夜8時30分～　#2&lt;br&gt;12月12日(土)夜8時30分～　#3&lt;br&gt;12月13日(日)夜8時30分～　#4&lt;br&gt;12月14日(月)夜8時30分～　#5&lt;br&gt;12月15日(火)夜8時30分～　#6&lt;br&gt;12月16日(水)夜8時30分～　#7&lt;br&gt;12月17日(木)夜8時30分～　#8&lt;br&gt;12月18日(金)夜8時30分～　#9（最終話）
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>こんばんは、朝山家です。_[第6話 最後の手段とオヤゴコロ]</title>
     <id>https://tver.jp/episodes/epb96245af</id>
@@ -2400,48 +2442,6 @@
             &lt;hr&gt;
             &lt;p&gt;
                 映画「九条の大罪」１月８日（金）全国公開！！ 出演：ムロツヨシ 関連作品を期間限定配信！！&lt;br&gt;★「お気に入り登録」で次話を見逃さない！★&lt;br&gt;------------&lt;br&gt;#1-3：12月11日(金)0:00～2月5日(金)23:59&lt;br&gt;#4：12月11日(金)0:00～12月18日(金)11:59&lt;br&gt;#5：12月14日(月)12:00～12月21日(月)11:59&lt;br&gt;#6：12月18日(金)12:00～12月25日(金)11:59&lt;br&gt;#7：12月21日(月)12:00～12月28日(月)11:59&lt;br&gt;#8：12月25日(金)12:00～1月1日(金)11:59&lt;br&gt;#9：12月28日(月)12:00～1月4日(月)11:59&lt;br&gt;#10：1月1日(金)12:00～1月8日(金)11:59&lt;br&gt;------------&lt;br&gt;虐待によって救急に運び込まれ、亡くなってしまった少女。その少女を虐待していた義父に怒りを抑えられず殴ってしまった松本（伊藤英明）は、警察に逮捕された挙句あおば台病院から無期限の出勤停止処分を受ける。児嶋（松本穂香）が救命救急への配置換えを濱田（ムロツヨシ）に直訴し、転科してきたことなど知る由もない謹慎中の松本は、師匠・円明（団時朗）の昔からの友人・石川祐三（品川徹）が老衰で臨終が近いと知り、すぐに医療用具を持参して円明の弟子・唯円（葵揚）と共に石川家へと向かう。だが、死を覚悟した様子の家族たちを前に、医者として、僧侶として、何かできることはあるのかと松本は葛藤することに。&lt;br&gt;ある夜、父のように慕う宮寺憲次（泉谷しげる）と飲みに行くことになった松本。そこで、「息子の哉が川遊びで溺死したことはもう忘れ、医者として普通に頑張れ」と憲次に励まされる。その帰り、偶然にもビルの工事現場で事故を目撃した松本は…。
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>ゆとりですがなにか_[第6話]</title>
-    <id>https://tver.jp/episodes/ep1psrms7a</id>
-    <updated>2026-12-14T12:00:00+09:00</updated>
-    <link href="https://tver.jp/episodes/ep1psrms7a" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr44y7mm5e.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ ゆとりですがなにか
-                        &lt;a href="https://tver.jp/series/sr44y7mm5e" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        2002年に行われた教育改正。完全週5日制。授業内容、時間数削減。絶対評価導入。「ゆとり第一世代」と呼ばれる1987年生まれの彼らは今年、29歳。人生の岐路を迎える。高校が休みの土日は塾通い。大学3年生、就活しようとしたらリーマンショック。いきなりの就職氷河期。入社1年目の3月に東日本大震災。＜みんな違ってみんな素敵＞と教えられたはずが、気づけばここは＜優勝劣敗の競争社会＞！！……果たして「ゆとり世代」は本当に「ゆとり」なのか？「ゆとり第一世代」と社会に括られるアラサー男子3人が、仕事に家族に恋に友情に、迷い、あがきながらも懸命に立ち向かう！笑いあり涙ありの人間ドラマが幕をあける！
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2026年12月14日(月)12時00分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2026年12月21日(月)11時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 2016年放送&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : 日テレ&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep1psrms7a.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                正和(岡田将生)は、妻子持ちのまりぶ(柳楽優弥)と妹のゆとり(島崎遥香)の関係を知り、麻生(吉田鋼太郎)と共にまりぶのアパートへ。さらに、取引先の野上(でんでん)が他社に乗り換えようとしているという問題が正和を悩ませる。一方、山路(松坂桃李)は学習障害の大悟のために尽力し、母親の奈々江(石橋けい)から信頼されるように。お互いを意識しあう2人。さらに佐倉(吉岡里帆)から連絡が来てモテ期到来!?&lt;br&gt;&lt;br&gt;詳細スケジュールはこちら↓↓　Huluでは全話配信中！見逃しを防ぐ「お気に入り登録」も！&lt;br&gt;＝＝＝＝＝＝＝＝＝＝＝＝＝＝&lt;br&gt;#1　12/4(金)12:00～&lt;br&gt;#2　12/5(土)12:00～&lt;br&gt;#3　12/6(日)12:00～&lt;br&gt;#4　12/7(月)12:00～&lt;br&gt;#5　12/10(木)12:00～&lt;br&gt;#6　12/14(月)12:00～&lt;br&gt;#7　12/17(木)12:00～&lt;br&gt;#8　12/21(月)12:00～&lt;br&gt;#9　12/24(木)12:00～&lt;br&gt;#10　12/28(月)12:00～&lt;br&gt;＝＝＝＝＝＝＝＝＝＝＝＝＝＝
             &lt;/p&gt;
         &lt;/body&gt;    </content>
   </entry>
