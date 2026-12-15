@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-15T14:05:52+09:00</updated>
+  <updated>2026-12-15T16:06:11+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>イ・サン_[第52話「波紋を呼ぶ側室」]</title>
+    <id>https://tver.jp/episodes/epiuv3gqjd</id>
+    <updated>2026-12-15T15:56:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epiuv3gqjd" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srtarneq9c.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ イ・サン
+                        &lt;a href="https://tver.jp/series/srtarneq9c" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        サンが11歳のとき、王位継承者であった父は、何者かの陰謀により謀反の濡れ衣を着せられ、&lt;br&gt;サンの祖父である第21代王・英祖（ヨンジョ）によって死に至らしめられる。&lt;br&gt;父を救えなかった無念、また最後に父が残した「聖君になれ」という言葉を胸に抱き、王位継承者となったサンは、民を大切にする賢君である祖父・英祖から、王としての哲学や手腕を学ぶ。一方で、サンの父を陥れた黒幕とその一派は朝廷内にはびこり、今度はサンの廃位や暗殺を企むのだった。しかし、陰謀や策略が渦巻く中にあっても、幼い頃に友情で結ばれたソンヨンとテス、頭脳明晰な側近ホン・グギョンなど周囲の人びとに支えられ、幾多の困難を乗り越えていく。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月15日(火)15時56分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月22日(火)15時56分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月15日(火)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : BS朝日&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epiuv3gqjd.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                サンがホン・グギョンの妹を側室に迎え入れた日の夜、ソンヨンは王様の画師として独り図画署でサンの肖像画を描いていた。だがサンへの想いは絶ち切れず、泣き伏すソンヨン。そこへサンがやってくる。サンは側室になるのではなく図画署に残ることを選んだのは、ソンヨン自身の意志だったのかと問う…。&lt;br&gt;今や朝廷の二つの要職を兼任し、王室の外戚にもなったホン・グギョン。老論（ノロン）派の長であり、サンから重臣に任命されて朝廷に復帰したチャン・テウは、ホン・グギョンが権力を振りかざし国政を牛耳っているとサンに進言する。&lt;br&gt;&lt;br&gt;【月曜～金曜ごご2時54分 BS朝日で放送】
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>VIVANT_[第二十一話 帰還を阻む魔の手!?出国への希望、現る]</title>
     <id>https://tver.jp/episodes/epxja1xcdy</id>
