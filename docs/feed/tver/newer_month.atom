@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-15T20:06:12+09:00</updated>
+  <updated>2026-12-15T22:06:01+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>kiDnap GAME_[第11話 ＜地上波版（日本語吹替）＞最終決戦！迫る決断の時！]</title>
+    <id>https://tver.jp/episodes/epubg55ect</id>
+    <updated>2026-12-15T21:54:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epubg55ect" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr3wsgs48k.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ kiDnap GAME
+                        &lt;a href="https://tver.jp/series/sr3wsgs48k" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        アジア7都市で同時に誘拐事件が発生するところから物語が始まる。東京、ソウル、台北、シンガポール、バンコク、マニラ、そして那覇。世界中でセンセーショナルに報道される中、被害者の家族のもとに一通のメールが届く「kiDnap GAMEに招待されました。愛する人を救うために、どこまでできますか？」。ゲームの出場者にはそれぞれ異なる指令が出され、大切な人を救うためには、他の出場者より先にミッションをクリアしなければならない。タイムリミットは10日間。国籍も、経歴も、宗教も異なる7人は何故ゲームの出場者になってしまったのか？このサバイバルゲームを主催しているのは一体誰なのか？そしてその目的は一体何なのか？妻を誘拐された東京の刑事、新出敏郎はソウルの医師、ハン・キジュと共に、人質全員の救出と犯人確保のために立ち上がる。新出は10日間で事件を解決できるのか？それとも、誰かがミッションを達成してしまうのか？極限状態で繰り広げられる究極のサバイバルゲームが、今開幕する！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月15日(火)21時54分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月22日(火)21時54分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月15日(火)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : フジテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epubg55ect.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                犯人は沙織の友人でもある上村園美だった。一人娘であるマリモを奪われたことに対する報復のための犯行だった。マリモは5年前の新出が起こした事故が原因で命を落としていた。新出の他、ゲームの参加者全員、皆それぞれがマリモの死に関与していたことが明かされる。新出が園美のもとへ急いでいると、後ろから来たスポーツカーに行く手を阻まれる。運転していたのはキジュであった。新出が自分を出し抜いて園美を確保するのではないかと、後を追ってきたのである。「裏切ったら殺すと言ったはずだ」キジュは新出に銃を向けた。新出は「俺を殺してリアンを助けろ」。だが、キジュには撃てない。「行こう。リアンと沙織が待っている」。2人は園美のもとに向かう。バラの花が咲く丘で二人は園美と対峙する。残り時間はあと5分。新出は、キジュは、沙織は、リアンは、世界中を巻き込んだ凶悪事件、kiDnap GAMEは衝撃の結末を迎える。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>孤独のグルメ Season6_[第6話 東京都新宿区高田馬場のシャン風豚高菜漬炒めと牛スープそば]</title>
     <id>https://tver.jp/episodes/epzuhgej8p</id>
