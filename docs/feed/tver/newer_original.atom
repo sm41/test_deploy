@@ -2,11 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/original</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-16T02:06:03+09:00</updated>
+  <updated>2026-12-16T10:06:01+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_original.atom" />
+  <entry>
+    <title>アナログナース～デジタルってなんなんだよ!?～_[【松下奈緒×岡田将生×中井貴一】スペシャルインタビュー]</title>
+    <id>https://tver.jp/episodes/eplsubh3oj</id>
+    <updated>2026-12-16T05:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/eplsubh3oj" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr3nt1h10j.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ アナログナース～デジタルってなんなんだよ!?～
+                        &lt;a href="https://tver.jp/series/sr3nt1h10j" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        デジタル時代の盲点を暴く、新時代の痛快医療ドラマが開幕！&lt;br&gt;&lt;br&gt;主演【松下奈緒】×脚本【中園ミホ】&lt;br&gt;&lt;br&gt;舞台は、大AI時代に突入した医療現場。&lt;br&gt;高度なシステムが医療を管理する中に現れたのが、データに表れないわずかな異変に気づき、記録は手書きにこだわる。たとえ電気がなくても、バッテリーが切れても、システムが止まっても、患者を救える最強ナース・那須田灯だ。&lt;br&gt;ただし、そのナースの給料は――現金払い。&lt;br&gt;&lt;br&gt;なぜ彼女は“アナログ”にこだわるのか。その謎はだれも知らない……。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月16日(水)05時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月31日(木)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : &lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレビ朝日&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/eplsubh3oj.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                【アナログナース】×【ザ・トラベルナース】&lt;br&gt;&lt;br&gt;松下奈緒×岡田将生×中井貴一　3人のスペシャルインタビューをお届け！&lt;br&gt;&lt;br&gt;ここでしか聞けない話が盛りだくさん！最終話では3人の共演シーンも！&lt;br&gt;これを見れば、最終話をもっと楽しめること間違いなしです。&lt;br&gt;&lt;br&gt;最終話は12月17日（木）よる9時放送&lt;br&gt;【松下奈緒主演】×【中園ミホ脚本】&lt;br&gt;&lt;br&gt;「ドクターX」「ザ・トラベルナース」の世界線と交差する医療3部作の集大成！&lt;br&gt;デジタル時代の盲点を暴く、新時代の痛快医療ドラマがついに完結！
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
 </feed>
