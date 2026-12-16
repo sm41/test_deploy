@@ -2,11 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/original</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-16T22:06:09+09:00</updated>
+  <updated>2026-12-17T00:05:54+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_original.atom" />
+  <entry>
+    <title>VIVANT_[【VIVANT】スペシャルコラボCM完全版 ～テント潜入作戦の裏側･･･親愛なる友との約束 サントリーPSB提供]</title>
+    <id>https://tver.jp/episodes/eptl8qvnly</id>
+    <updated>2026-12-17T00:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/eptl8qvnly" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srufa4d98z.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ VIVANT
+                        &lt;a href="https://tver.jp/series/srufa4d98z" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        主演・堺雅人×監督・福澤克雄！敵か味方か、味方か敵か―2023年夏、日本中を熱狂させた『VIVANT』が日曜劇場に帰ってくる！&lt;br&gt;前作のラストシーンから直結する今作。堺演じる乃木憂助の冒険には、まだ続きがあった。乃木が目にした赤い饅頭は何を意味しているのか？“世界を巻き込む大きな渦”が遂に、別班を飲み込んでいく――。&lt;br&gt;新たなる謎、そして愛と裏切り…。感動もスケールも全てが前作を超えるエンターテインメント！！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月17日(木)00時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月16日(土)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : &lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : TBS&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/eptl8qvnly.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                『VIVANT』× サントリーPSB スペシャルコラボレーション企画！&lt;br&gt;▼日曜劇場『VIVANT』と、サントリーのパーフェクトサントリービールとの、史上類を見ない業界最大規模のコラボレーションが実現！&lt;br&gt;▼本編では明かされない第1シーズンの舞台裏、テント潜入作戦の真実が、コラボCMでのみ明かされる！！&lt;br&gt;▼初登場キャスト「AIハヤト」の誕生秘話、乃木憂助との関係性など、第2シーズンを視聴する前に押さえておきたい知識満載の約7分！&lt;br&gt;▼さらに、AIは愛を理解できるのか！？ビールの本当の美味しさを理解できるのか！？&lt;br&gt;AIバブルの今だからこそ、届けたい物語と感じて欲しい心が、ここにあります&lt;br&gt;&lt;br&gt;※このコンテンツはお酒に関する内容を含んでいます。20歳未満の飲酒は法律で禁止されています。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
 </feed>
