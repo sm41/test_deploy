@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/year</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-16T20:06:16+09:00</updated>
+  <updated>2026-12-16T22:06:09+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_year.atom" />
+  <entry>
+    <title>シュガードッグライフ_[#７　甘くておいしいサプライズ]</title>
+    <id>https://tver.jp/episodes/eph93b8xu1</id>
+    <updated>2026-12-16T20:30:00+09:00</updated>
+    <link href="https://tver.jp/episodes/eph93b8xu1" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srzpgnldmq.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ シュガードッグライフ
+                        &lt;a href="https://tver.jp/series/srzpgnldmq" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        天然たらしなおまわりさん×料理上手な大学生&lt;br&gt;おうちごはんから始まるじわキュンラブ
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月16日(水)20時30分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月16日(土)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 2024年放送&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : ABCテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/eph93b8xu1.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                天沢（多和田任益）の腕枕で目を覚ました唯純（田中洸希）は、恥ずかしさに悶えてしまう。そんな時天沢の誕生日が近いことを知り、サプライズで祝おうと決意。しかし、何が欲しいかわからない。唯純は親友の陽平（植村颯太）と東海林（楽駆）のアドバイスを受け、手作りケーキを贈ることに。&lt;br&gt;日々試行錯誤を重ね、迎えた当日。何も知らない天沢から、急遽実家で過ごすことになったと電話が入り…&lt;br&gt;&lt;br&gt;＝＝＝＝＝配信スケジュール＝＝＝＝＝&lt;br&gt;12月10日(木)夜8時30分～　#1&lt;br&gt;12月11日(金)夜8時30分～　#2&lt;br&gt;12月12日(土)夜8時30分～　#3&lt;br&gt;12月13日(日)夜8時30分～　#4&lt;br&gt;12月14日(月)夜8時30分～　#5&lt;br&gt;12月15日(火)夜8時30分～　#6&lt;br&gt;12月16日(水)夜8時30分～　#7&lt;br&gt;12月17日(木)夜8時30分～　#8&lt;br&gt;12月18日(金)夜8時30分～　#9（最終話）
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>こんばんは、朝山家です。_[最終話 朝山家の人々]</title>
     <id>https://tver.jp/episodes/epceuf6xc9</id>
