@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-19T00:06:13+09:00</updated>
+  <updated>2026-12-19T02:06:01+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>まめとむぎ_[最終話 ちゃんと本音でぶつかったから]</title>
+    <id>https://tver.jp/episodes/epbd2408gk</id>
+    <updated>2026-12-19T00:52:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epbd2408gk" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sra53ndlrw.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ まめとむぎ
+                        &lt;a href="https://tver.jp/series/sra53ndlrw" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        ファッション誌編集者・麦（齋藤飛鳥）は、社内不倫の発覚で仕事も夢も失う。失意の中、かつて通った居酒屋＜大豆堂＞を訪れ、店主・まめ（富田望生）と再会。店の再建に奮闘する中で、二人が“発酵”するように自分らしい人生と新たな居場所を見つけていく、人生再起の物語。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月19日(土)00時52分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月09日(土)00時51分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月18日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレ東&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epbd2408gk.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                互いの本音をぶつけ合った麦（齋藤飛鳥）とまめ（富田望生）。＜大豆堂＞の店長として生きる決意を語った麦は、発酵の修行へ旅立つまめを笑顔で送り出す。それから一年。店を守り抜いた麦のもとへ、海外で経験を積んだまめがサプライズで帰国。集まった仲間たちと特製味噌の料理を囲み、再会を喜び合う。果たして、麦と種との恋の行方は―？そして、発酵を通して成長した二人が選んだ未来とは。温かな余韻に包まれる最終話！　［期間限定無料配信］　テレビ東京にて10月2日(金)スタート！毎週金曜深夜24時12分より放送！
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>溺愛　～ 実は、最強ヒーロー ～_[第8話]</title>
     <id>https://tver.jp/episodes/epxxxapni4</id>
