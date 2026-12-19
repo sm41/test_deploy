@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-19T20:05:53+09:00</updated>
+  <updated>2026-12-19T22:06:08+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>おいしい給食 season4_[最終話「ふたつめのライセンス」]</title>
+    <id>https://tver.jp/episodes/epw17jxudh</id>
+    <updated>2026-12-19T22:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epw17jxudh" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sror18d91h.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ おいしい給食 season4
+                        &lt;a href="https://tver.jp/series/sror18d91h" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        給食マニアの教師・甘利田幸男（市原隼人）と、給食マニアの生徒による、どちらが給食を「おいしく食べるか」という闘いを描く、笑って泣ける学園グルメコメディ。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月19日(土)22時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2026年12月26日(土)21時29分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月19日(土)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : BS12 トゥエルビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epw17jxudh.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                今月の献立が配布されてから、待ちに待った日がついにやってきた。沖縄のソウルフード【沖縄そば】に、朝から妄想を膨らませる甘利田（市原隼人）。一方、南風山中学との合併、そして給食から弁当への移行という提案に、牧志間中学は大きく揺れ動いていた。給食を体験したこともない南風山中校長の宮里(八嶋智人)の暴論に寄り切られそうになっている中、思わぬ事件が勃発。図らずも宮里は、甘利田の給食風景を目撃することになる。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>孤独のグルメ Season11_[第8話 台湾ラーメンと水餃子]</title>
     <id>https://tver.jp/episodes/epse9lqugw</id>
