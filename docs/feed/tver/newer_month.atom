@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-23T00:06:17+09:00</updated>
+  <updated>2026-12-23T02:06:05+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>フレンチ オン アイス～聖夜のLevel4～_[第2話 転向]</title>
+    <id>https://tver.jp/episodes/epv2j529tj</id>
+    <updated>2026-12-23T00:25:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epv2j529tj" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srk0qk6rlh.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ フレンチ オン アイス～聖夜のLevel4～
+                        &lt;a href="https://tver.jp/series/srk0qk6rlh" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        フレンチレストランで働く若手シェフのサクラは、日常の色々な事をことあるごとにフィギュアスケートに紐付けてしまう、フィギュアオタク。&lt;br&gt;そんなサクラに全日本フィギュア開幕前日のクリスマスイブ、「ある奇跡」が起こる…&lt;br&gt;&lt;br&gt;主演は 地上波ドラマ初出演となる乃木坂46の川﨑桜。&lt;br&gt;脇を固めるのは、豪華スケーター陣。無良崇人、村上佳菜子、三原舞依、樋口新葉、中野友加里に加え&lt;br&gt;長年、フィギュア中継のテーマ曲「ボレロ」を担当してきたソプラニスタの岡本知高。&lt;br&gt;聖夜のレストランを舞台に巻き起こる物語を、フィギュア愛全開でお届けします。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月23日(水)00時25分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年03月21日(日)23時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月22日(火)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : フジテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epv2j529tj.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                ウェイターのマイ（三原舞依）が驚異的な柔軟姿勢で窓拭きをする開店前の「kiss＆cry」。&lt;br&gt;カリスマシェフ・タカヒト（無良崇人）がサクラ(川崎桜）を呼ぶと、&lt;br&gt;紹介したのは、かつて味噌煮込みうどんの料理人をやっていたカナコ（村上佳菜子）。&lt;br&gt;そんなカナコの経歴に、サクラのテンションは爆上がり！&lt;br&gt;2人はフィギュアのカップル競技の如く、息ぴったりで料理を作っていく。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>100日後に別れる僕と彼_[第3話「それぞれの無理」《ドラマイズム》]</title>
     <id>https://tver.jp/episodes/epqbyamam1</id>
