@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-24T20:06:06+09:00</updated>
+  <updated>2026-12-24T22:06:20+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>チュパカブラ轢いちゃった_[第2話　日常の皮、剥けちゃった]</title>
+    <id>https://tver.jp/episodes/epihw2nvlm</id>
+    <updated>2026-12-24T21:54:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epihw2nvlm" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srqpllfku0.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ チュパカブラ轢いちゃった
+                        &lt;a href="https://tver.jp/series/srqpllfku0" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        「ミスマガジン2025」受賞者6名が総出演！！『TXQ FICTION』などを手掛けるフェイクドキュメンタリー「Q」の原作を実写ドラマ化！未確認生物を轢いてしまった女子高生たちを待ち受けるのは──。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月24日(木)21時54分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月24日(日)19時30分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月24日(木)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : TOKYO MX&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epihw2nvlm.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                ミナミ(晴こころ)の突然の死を目の当たりにしたマキ(永岡ゆきね)とサエジマ(太田しずく)は、人間そっくりの姿をした未確認生物「ゴム人間」が、身近な人々と入れ替わっていることに気づく。アヤネ(冨永実里)、ユリカ(まるやそら)、リコ(江下晏梨)までもがゴム人間と化し、学校で交わされる会話や日常の光景は、少しずつ奇妙なものへと変わっていく。互いを唯一の理解者として支え合うマキとサエジマだったが、マキは次第にゴム人間たちとの学校生活に馴染み始める。一方、サエジマは元の世界を取り戻すべく、ある大胆な行動に出ようとしていた。 果たして、二人はかつての日常を取り戻すことができるのか?そして、すっかり様変わりしてしまった世界で、マキたちが迎える青春の結末とはー。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>孤独のグルメ Season6_[第12話（最終回） 東京都品川区五反田の揚げトウモロコシと牛ご飯]</title>
     <id>https://tver.jp/episodes/epa3nkxetr</id>
