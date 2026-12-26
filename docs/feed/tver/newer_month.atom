@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-26T14:06:29+09:00</updated>
+  <updated>2026-12-26T16:06:02+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>花ざかりの君たちへ_[#4 ジャンプ失敗したら強制帰国！？【あの日の空を】]</title>
+    <id>https://tver.jp/episodes/ep5gc0qkwp</id>
+    <updated>2026-12-26T15:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep5gc0qkwp" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srxb84ehx2.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 花ざかりの君たちへ
+                        &lt;a href="https://tver.jp/series/srxb84ehx2" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        世代を超えて愛され続けてきた、シリーズ累計1,700万部を突破の大ヒット漫画『花ざかりの君たちへ』。連載開始30周年を記念して新たにドラマ化！憧れの人に会うため、男のふりをして全寮制の男子校・桜咲学園へ転入した芦屋瑞稀(河村花)を待っていたのは、個性豊かな仲間たち！秘密の男子校生活は、恋に、友情に、毎日が大騒ぎ！今、一度きりの青春が走り出す――！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月26日(土)15時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月16日(土)14時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月26日(土)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : 日テレ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep5gc0qkwp.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                瑞稀(河村花)の兄・芦谷静稀(安達祐人)が日本にやってくることに。男装がバレないか不安な瑞稀。一方、佐野(長谷川慎)は復帰後もハイジャンを跳べずにいた。そんな中、桜咲学園に乗り込んできた静稀は、瑞稀をアメリカに連れて帰ろうとする。拒否する瑞稀に、静稀は「期日までに佐野が跳べれば、瑞稀が日本に残ることを認める」と宣言。一方、中津(藤原樹)も親友であるはずの瑞稀にそれ以上の想いを抱えているようで…
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>VIVANT_[第十四話 裏切りの行方、別班を狙った宿敵の全貌]</title>
     <id>https://tver.jp/episodes/eph9x0pmhg</id>
