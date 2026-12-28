@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-28T10:06:06+09:00</updated>
+  <updated>2026-12-28T12:05:55+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>華麗なるスパイス_[第28話 あなたは最高！それがすべて]</title>
+    <id>https://tver.jp/episodes/ep49ucb8v2</id>
+    <updated>2026-12-28T12:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep49ucb8v2" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr28zn0s0f.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 華麗なるスパイス
+                        &lt;a href="https://tver.jp/series/sr28zn0s0f" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        金馬奨、金鐘奨受賞俳優、吳慷仁(ウー・カンレン)主演作品。高級レストランの敏腕シェフと夜市の女王がおくるグルメ・ラブコメディ！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月28日(月)12時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月04日(月)12時00分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月27日(日)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : IBCテレビ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep49ucb8v2.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                泥酔した天志(ティエンジー)は、秘密を漏らした勢いで如曦(ルーシー)と一夜を共にしてしまう。一方、新生活を始めた廷恩(ティンエン)と芬青(フェンチン)は、伝統料理をヒントに新メニューを開発。料理を通じて心を通わせる二人の姿は、まさに最高のパートナー。しかし、その仲睦まじい光景を遠くから見つめる少威(シャオウェイ)の心には、ある決意が宿っていた。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>時代劇シリーズ　必殺橋掛人_[第３話　神田のゆうれい坂を探ります]</title>
     <id>https://tver.jp/episodes/ep49zovnot</id>
