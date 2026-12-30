@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2026-12-30T16:06:09+09:00</updated>
+  <updated>2026-12-30T18:06:17+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>劇映画　孤独のグルメ_[劇映画 孤独のグルメ]</title>
+    <id>https://tver.jp/episodes/epkp7338hl</id>
+    <updated>2026-12-30T17:55:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epkp7338hl" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr1tn9u6sx.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 劇映画　孤独のグルメ
+                        &lt;a href="https://tver.jp/series/sr1tn9u6sx" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        主人公・井之頭五郎を演じるのは、個性的かつ実力派俳優、松重豊。SPA(スパ)!で人気沸騰中のマンガ「孤独のグルメ」がテレビ東京の水曜深夜に異色の連続グルメドラマとして誕生！&lt;br&gt;個人で輸入雑貨商を営む男・”井之頭　五郎（いのがしら　ごろう）”は、商用で日々いろいろな街を訪れる。そして一人、ふと立ち寄った店で食事をする。そこで、まさに言葉に表現できないようなグルメたちに出会うのであった…。ただ料理のうんちくを述べるのではなく、ひたすらに主人公の食事シーンと心理描写をつづり、ドキュメンタリーのように淡々とストーリーが流れていく原作人気マンガ、「孤独のグルメ」を実写化。&lt;br&gt;【キャスト】&lt;br&gt;井之頭　五郎…松重 豊 ほか&lt;br&gt;【コーナー出演】&lt;br&gt;久住昌之&lt;br&gt;【スタッフ】&lt;br&gt;原作： 『孤独のグルメ』作／久住昌之・画／谷口ジロー（扶桑社刊）&lt;br&gt;脚本： 田口佳宏　板坂 尚　&lt;br&gt;監督： 溝口憲司　宝来忠昭&lt;br&gt;音楽： 久住昌之&lt;br&gt;&lt;br&gt;©2012　久住昌之・谷口ジロー・扶桑社/テレビ東京
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2026年12月30日(水)17時55分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月06日(水)17時54分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月30日(水)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレ東&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epkp7338hl.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                井之頭五郎（松重豊）は、かつての恋人・小雪の娘、千秋（杏）からとある依頼の連絡があり飛行機の機内で腹を減らしながらフランス・パリへ向かう。パリに到着し、空腹をいつものように満たし、千秋とともに依頼者の祖父の元へ向かう。そこで、千秋の祖父である一郎（塩見三省）から、「子供の頃に飲んだスープがもう一度飲みたい。食材を集めて探して欲しい。」とお願いされる。わずかな地名をヒントに、五郎も行って食材を探してみることにしたのだが…。フランス、韓国、長崎、東京。究極のスープを求めて、五郎は世界へ漕ぎだす！しかし…スープ探しのはずが、行く先々で様々な人や事件に遭遇。次第に大きな何かに巻きこまれていく…。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>新五捕物帳_[第１０話：闇をさく心の叫び]</title>
     <id>https://tver.jp/episodes/ep0styznuf</id>
