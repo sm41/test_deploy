@@ -2,13 +2,139 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2027-01-01T20:06:01+09:00</updated>
+  <updated>2027-01-01T22:05:49+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>松本清張シリーズ_[やさしい地方]</title>
+    <id>https://tver.jp/episodes/epkzrccqyn</id>
+    <updated>2027-01-01T21:54:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epkzrccqyn" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr6ofe57e5.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 松本清張シリーズ
+                        &lt;a href="https://tver.jp/series/sr6ofe57e5" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        人間の深奥を見据え、社会の闇に挑んだ日本文学界の頂点、小説家・松本清張 原作のサスペンスを厳選して放送。&lt;br&gt;ミステリーの枠を越えた重厚な人間ドラマをお楽しみください。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2027年01月01日(金)21時54分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月15日(金)21時53分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 1月1日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : BS11&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epkzrccqyn.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                沼地（古谷）は一介の弁護士としての人生に飽き足らず国会議員に立候補して当選する。予算委員会の代表質問で大臣の汚職を鋭く追及して華々しくマスコミに報道されるが、裏で黒い金を受け取り追及は尻つぼみとなる。&lt;br&gt;&lt;br&gt;愛人の規美子（沖）を妊娠させる一方で、鉱山会社をもつ未亡人・タツ子（加藤）にも取り入る。&lt;br&gt;&lt;br&gt;国会が解散され、沼地は再出馬するが、議会での取引がたたって落選する。タツ子は「議員なんて諦めて私と結婚しなさい。」と迫る。&lt;br&gt;&lt;br&gt;沼地は返り咲きを諦めない。出産の為、信州・飯田の助産婦に預けていた規美子が子供が生まれたと手紙で知らせてきた。沼地はタツ子という金づるを失わないため、規美子と子供を殺そうと決心する……。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>松本清張シリーズ_[鬼畜]</title>
+    <id>https://tver.jp/episodes/epi1j8kvar</id>
+    <updated>2027-01-01T21:54:00+09:00</updated>
+    <link href="https://tver.jp/episodes/epi1j8kvar" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr6ofe57e5.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 松本清張シリーズ
+                        &lt;a href="https://tver.jp/series/sr6ofe57e5" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        人間の深奥を見据え、社会の闇に挑んだ日本文学界の頂点、小説家・松本清張 原作のサスペンスを厳選して放送。&lt;br&gt;ミステリーの枠を越えた重厚な人間ドラマをお楽しみください。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2027年01月01日(金)21時54分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月15日(金)21時53分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 1月1日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : BS11&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epi1j8kvar.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                保夫（たけし）と春江（黒木）の夫婦は小さな印刷所を営み、子供はいない。ある日、保夫の愛人・昌代（室井）が5歳の保（片岡）、4歳の良子（佐藤）、10ヶ月の庄二（諸岡）を連れて生活費と養育費を要求しにくる。春江は保夫が3人を認知していると知り、怒りが収まらない。やがて昌代が失跡、子供たちの世話は保夫がすることに。そんな中、顔に毛布が落ちて庄二が窒息死してしまう。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
+  <entry>
+    <title>松本清張シリーズ_[状況曲線]</title>
+    <id>https://tver.jp/episodes/ep3qt75i47</id>
+    <updated>2027-01-01T21:54:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep3qt75i47" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr6ofe57e5.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 松本清張シリーズ
+                        &lt;a href="https://tver.jp/series/sr6ofe57e5" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        人間の深奥を見据え、社会の闇に挑んだ日本文学界の頂点、小説家・松本清張 原作のサスペンスを厳選して放送。&lt;br&gt;ミステリーの枠を越えた重厚な人間ドラマをお楽しみください。
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2027年01月01日(金)21時54分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月15日(金)21時53分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 1月1日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : BS11&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep3qt75i47.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                大手建設会社「日星建設」の事業開発室長・大石謙吉は、専務の味岡正弘とともに、岐阜県のバイパス工事をめぐって各建設会社の代表たちが話し合う「談合」に出席した。&lt;br&gt;幹事である味岡が多数決の原則を提案したところ、弱小建設会社「甲東興行」の榊原孝助が激しく反対した。榊原は自分の所に仕事をくれないと、この談合を検察に告白すると脅して去っていった。味岡は、事態をうまく収拾するよう大石に命じ、大石はその夜、下請けの手配師・中橋に密かに善処を頼んだ。味岡は、高級官僚に顔が利く謎めいた老人・巨勢堂明が主宰する談合組織「南苑会」に入っており、工事の情報を優先的に得ていた。先の談合の数日後、味岡は「南苑会」の事務所を訪ね、巨勢から今度の工事に関する新しい情報を得た。その帰り、何気なくそのビルの屋上に出た味岡は、男の死体を発見する。&lt;br&gt;死んでいたのは、あの榊原だった。味岡は動転して立ち去るところを人に目撃されてしまい、自分が犯人だと疑われるのではないかと激しくおびえるのだった。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>イ・サン_[第65話「悲しき暗殺者」]</title>
     <id>https://tver.jp/episodes/epfk2bw4pl</id>
