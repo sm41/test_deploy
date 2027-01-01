@@ -2,13 +2,55 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/month</title>
   <id>https://tver.jp/</id>
-  <updated>2027-01-01T22:05:49+09:00</updated>
+  <updated>2027-01-02T00:05:55+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_month.atom" />
+  <entry>
+    <title>相棒 season25_[元日スペシャル第9話「終わりなき旅」]</title>
+    <id>https://tver.jp/episodes/ep8a1e2gls</id>
+    <updated>2027-01-01T23:15:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep8a1e2gls" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/sr9nwp97r5.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 相棒 season25
+                        &lt;a href="https://tver.jp/series/sr9nwp97r5" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        《四半世紀》の誇りを胸に――&lt;br&gt;メモリアルシーズン【season25】!!&lt;br&gt;&lt;br&gt;前代未聞の《相棒豪華リレー》が実現！&lt;br&gt;杉下右京の相棒は、亀山薫から神戸尊へ…&lt;br&gt;【相棒】の歴史が動く!!
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2027年01月01日(金)23時15分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月13日(水)21時54分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : 1月1日(金)放送分&lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : テレビ朝日&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep8a1e2gls.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                都内の殺人事件現場から、3億円が奪われた2年前の未解決誘拐事件のカセットテープが発見された。警視庁は2つの事件に繋がりがあると、2年前の事件が起きた仙台の宮城県警と捜査を始める。一方、ロンドンから帰国した右京は、天候不順で仙台空港に到着。事件の一報を聞き独自に動き始める。2年前の事件捜査には、開発中の警察庁のAIが使われていたことが分かるが、その技術推進企画室の室長は…右京の元相棒・神戸尊だった。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
   <entry>
     <title>松本清張シリーズ_[やさしい地方]</title>
     <id>https://tver.jp/episodes/epkzrccqyn</id>
@@ -300,132 +342,6 @@
             &lt;hr&gt;
             &lt;p&gt;
                 一連の確執を経て『エレガンス』のNo.2へと上り詰めた彩香（齊藤なぎさ）。しかし、追い詰められた麗子（結城萌）が裏で手を回したことで、彩香の身に危険が迫る。&lt;br&gt;互いの孤独と覚悟を分かち合った彩香と直人（中村海人）は、ついに結ばれ、「いつか夜の世界のドンと女帝になる」と未来を誓い合う。
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>女帝_[第７話・蜜の罠と黒い影]</title>
-    <id>https://tver.jp/episodes/ept5rirptb</id>
-    <updated>2027-01-01T00:00:00+09:00</updated>
-    <link href="https://tver.jp/episodes/ept5rirptb" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srfdqspbyu.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ 女帝
-                        &lt;a href="https://tver.jp/series/srfdqspbyu" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        立花彩香は熊本で暮らす普通の女子高生。&lt;br&gt;スナックを営む母親と2人、母子家庭だったが、平凡ながらも幸せな日常を送っていた。&lt;br&gt;しかし初恋相手の裏切りにより人生が一変する。&lt;br&gt;そして、その裏切りを金と権力の力で無かったことにしようとする者たち...。&lt;br&gt;時を同じくして母を病で亡くした彩香は、高校を退学すると熊本を離れ、水商売の世界に身を投じると、自分の人生を踏みにじった権力社会への復讐を誓う。&lt;br&gt;金も権力も持たない彩香が、女という武器を使い、”夜の世界”に君臨する“女帝”へと成りあがっていく―。&lt;br&gt;政治家も、実業家も、ヤクザさえも、美貌と知性、そして復讐心で魅了する彩香。&lt;br&gt;その先にあるのは愛か―。それとも破滅か―。
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2027年01月01日(金)00時00分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2027年01月14日(木)23時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月3日(木)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : 読売テレビ&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ept5rirptb.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                銀座での地位を着実に固め始める彩香（齊藤なぎさ）の元に、大阪から親友の美樹（中村守里）が上京し、2人での同居生活がスタートする。一方、実家の会社が突如倒産し、崖っぷちに追い込まれた薫（矢野ななか）は「本気で女帝を目指す」と宣言。彩香をライバル視し、周囲を巻き込んだ過激なアプローチで客を奪おうと焦りを募らせていく。
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>女帝_[第６話・銀座の洗礼]</title>
-    <id>https://tver.jp/episodes/epjstczrp6</id>
-    <updated>2027-01-01T00:00:00+09:00</updated>
-    <link href="https://tver.jp/episodes/epjstczrp6" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srfdqspbyu.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ 女帝
-                        &lt;a href="https://tver.jp/series/srfdqspbyu" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        立花彩香は熊本で暮らす普通の女子高生。&lt;br&gt;スナックを営む母親と2人、母子家庭だったが、平凡ながらも幸せな日常を送っていた。&lt;br&gt;しかし初恋相手の裏切りにより人生が一変する。&lt;br&gt;そして、その裏切りを金と権力の力で無かったことにしようとする者たち...。&lt;br&gt;時を同じくして母を病で亡くした彩香は、高校を退学すると熊本を離れ、水商売の世界に身を投じると、自分の人生を踏みにじった権力社会への復讐を誓う。&lt;br&gt;金も権力も持たない彩香が、女という武器を使い、”夜の世界”に君臨する“女帝”へと成りあがっていく―。&lt;br&gt;政治家も、実業家も、ヤクザさえも、美貌と知性、そして復讐心で魅了する彩香。&lt;br&gt;その先にあるのは愛か―。それとも破滅か―。
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2027年01月01日(金)00時00分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2027年01月14日(木)23時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 11月26日(木)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : 読売テレビ&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epjstczrp6.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                ミナミでの激闘を経て、舞台は夜の世界の最高峰・東京・銀座へ。さらなる高みを目指す彩香（齊藤なぎさ）は、高級クラブ『アマン』で新たなスタートを切る。だがそこで待っていたのは、大学に通いながらも圧倒的な人気を誇る売れっ子ホステス・薫（矢野ななか）だった。
-            &lt;/p&gt;
-        &lt;/body&gt;    </content>
-  </entry>
-  <entry>
-    <title>女帝_[第９話・堕ちた蝶]</title>
-    <id>https://tver.jp/episodes/epj0xtbnqh</id>
-    <updated>2027-01-01T00:00:00+09:00</updated>
-    <link href="https://tver.jp/episodes/epj0xtbnqh" />
-    <content>        &lt;body&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srfdqspbyu.jpg"&gt;
-            &lt;hr&gt;
-            &lt;div&gt;
-                &lt;details&gt;
-                    &lt;summary&gt;
-                        🎞️ 女帝
-                        &lt;a href="https://tver.jp/series/srfdqspbyu" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
-                    &lt;/summary&gt;
-                    &lt;p&gt;
-                        立花彩香は熊本で暮らす普通の女子高生。&lt;br&gt;スナックを営む母親と2人、母子家庭だったが、平凡ながらも幸せな日常を送っていた。&lt;br&gt;しかし初恋相手の裏切りにより人生が一変する。&lt;br&gt;そして、その裏切りを金と権力の力で無かったことにしようとする者たち...。&lt;br&gt;時を同じくして母を病で亡くした彩香は、高校を退学すると熊本を離れ、水商売の世界に身を投じると、自分の人生を踏みにじった権力社会への復讐を誓う。&lt;br&gt;金も権力も持たない彩香が、女という武器を使い、”夜の世界”に君臨する“女帝”へと成りあがっていく―。&lt;br&gt;政治家も、実業家も、ヤクザさえも、美貌と知性、そして復讐心で魅了する彩香。&lt;br&gt;その先にあるのは愛か―。それとも破滅か―。
-                    &lt;/p&gt;
-                    &lt;hr&gt;
-                &lt;/details&gt;
-            &lt;/div&gt;
-            &lt;table&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🕘 配信開始 : 2027年01月01日(金)00時00分&lt;/div&gt;
-                        &lt;div&gt;🕓 配信終了 : 2027年01月14日(木)23時59分&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-                &lt;th&gt;
-                    &lt;td&gt;
-                        &lt;div&gt;🗓️ 放送&amp;emsp; : 12月17日(木)放送分&lt;/div&gt;
-                        &lt;div&gt;📡 放送局 : 読売テレビ&lt;/div&gt;
-                    &lt;/td&gt;
-                &lt;/th&gt;
-            &lt;/table&gt;
-            &lt;hr&gt;
-            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/epj0xtbnqh.jpg"&gt;
-            &lt;hr&gt;
-            &lt;p&gt;
-                無事に退院を果たし、1ヶ月ぶりに現場へ復帰した彩香（齊藤なぎさ）。しかし、ネット上で流れた事実無根の悪質な噂により、客足が遠のくピンチに見舞われる。卑劣な策で追い詰めようとする薫（矢野ななか）に対し、彩香は自らの誠実さと築き上げてきた信頼を武器に反撃を開始。やがて2人の因縁は、思いもよらぬ形で決着を迎える。
             &lt;/p&gt;
         &lt;/body&gt;    </content>
   </entry>
