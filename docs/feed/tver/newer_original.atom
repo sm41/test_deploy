@@ -2,11 +2,53 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <title>新着/ドラマ/original</title>
   <id>https://tver.jp/</id>
-  <updated>2027-01-02T22:06:04+09:00</updated>
+  <updated>2027-01-03T00:06:05+09:00</updated>
   <author>
     <name>John Doe</name>
     <email>john@example.com</email>
   </author>
   <link rel="alternate" href="https://sm41.github.io/test_deploy/" />
   <link rel="self" href="https://sm41.github.io/test_deploy/feed/tver/newer_original.atom" />
+  <entry>
+    <title>白銀山荘占拠_[The worst customer]</title>
+    <id>https://tver.jp/episodes/ep7bdswh6h</id>
+    <updated>2027-01-03T00:00:00+09:00</updated>
+    <link href="https://tver.jp/episodes/ep7bdswh6h" />
+    <content>        &lt;body&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/series/xlarge/srxmr1z44t.jpg"&gt;
+            &lt;hr&gt;
+            &lt;div&gt;
+                &lt;details&gt;
+                    &lt;summary&gt;
+                        🎞️ 白銀山荘占拠
+                        &lt;a href="https://tver.jp/series/srxmr1z44t" target="_blank" rel="noopener noreferrer"&gt;🔗&lt;/a&gt;
+                    &lt;/summary&gt;
+                    &lt;p&gt;
+                        2027年も…「嘘だろ…！！」&lt;br&gt;「大病院占拠」「新空港占拠」「放送局占拠」に続き&lt;br&gt;今度は雪山に佇む山荘“白銀山荘”を武装集団が占拠した！&lt;br&gt;駆り出されたのは……あの刑事・武蔵三郎(櫻井翔)！&lt;br&gt;武装集団の正体は？そして狙いは？&lt;br&gt;徐々に真相が明かされる！&lt;br&gt;一瞬も目が離せない、タイムリミットバトルサスペンス！！&lt;br&gt;占拠シリーズ新作、2時間ドラマで堂々開幕！
+                    &lt;/p&gt;
+                    &lt;hr&gt;
+                &lt;/details&gt;
+            &lt;/div&gt;
+            &lt;table&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🕘 配信開始 : 2027年01月03日(日)00時00分&lt;/div&gt;
+                        &lt;div&gt;🕓 配信終了 : 2027年01月17日(日)21時59分&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+                &lt;th&gt;
+                    &lt;td&gt;
+                        &lt;div&gt;🗓️ 放送&amp;emsp; : &lt;/div&gt;
+                        &lt;div&gt;📡 放送局 : 日テレ&lt;/div&gt;
+                    &lt;/td&gt;
+                &lt;/th&gt;
+            &lt;/table&gt;
+            &lt;hr&gt;
+            &lt;img src="https://image-cdn.tver.jp//images/content/thumbnail/episode/xlarge/ep7bdswh6h.jpg"&gt;
+            &lt;hr&gt;
+            &lt;p&gt;
+                白銀山荘占拠事件の少し前。&lt;br&gt;スキー旅行へと向かう途中、休暇中の刑事・武蔵三郎(櫻井翔)は、とある飲食店に立ち寄る。しかし、その店は想定外の事態から人質を取った違法薬物の運び屋たちによって占拠されていた。&lt;br&gt;思いがけず武蔵を客として迎え入れてしまった運び屋たちは、占拠の事実を悟られまいと必死に取り繕う。しかし、事態は次第に思わぬ方向へと転がっていく。&lt;br&gt;果たして彼らは、この「最悪の客」を騙し切り、無事に逃げ切ることができるのか!?&lt;br&gt;Hulu独占オリジナルドラマ「白銀山荘占拠前 The worst customer」の短縮版。
+            &lt;/p&gt;
+        &lt;/body&gt;    </content>
+  </entry>
 </feed>
